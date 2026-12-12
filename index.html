@@ -448,5 +448,25 @@ phones.forEach(p => { if(FIX[p.img]) p.img = FIX[p.img]; });
 
 renderPhones();
 </script>
+   <script>
+const MORE = {
+OPPO:"A5i:30999,A5x:31999,A6x:33999,A5:42999,A6c:46999,A5 Pro:54999,A6k:56999,A6:74999,A6 Pro:74999,Reno 13F:79999,A6s:99999,Reno 14F:99999,A6s Pro:119999,Reno 15F:134999,Reno 13:149999,Reno 16F:179999,Reno 15:189999,Reno 16:219999,Reno 15 Pro:249999",
+Vivo:"Y04:30999,Y19s:36999,Y05:44999,Y31d:69999,V50 Lite:73999,V60 Lite:76999,V40e:99999,Y500:99999,V70 FE:124999,V50:139999,V40:139999,V80 Lite:145999,V60:149999,X200 FE:219999,X300 FE:269999,X200 Pro:329999,X300 Pro:349999,X Fold5:569999",
+Tecno:"Spark Go 2:26999,Spark 40C:29999,Spark 40:43999,Camon 40:57999,Spark 50:60999,Spark 40 Pro Plus:65999,Camon 50:89999,Camon 50 Ultra:119999",
+Redmi:"15C:39999,15:54999,Note 14:57999,Note 15:69999,Note 15 Pro:82999",
+Realme:"Note 60:24999,C61:30999,C100i:34999,Note 70:39999,C71:44999,C75x:49999,C85:59999,C85 Pro:64999,14T:79999,15T:89999,14:99999,15:119999,16:129999,15 Pro:159999,16 Pro:169999,GT 7T:169999,GT 7:199999"
+};
+Object.entries(MORE).forEach(([brand,list]) => list.split(",").forEach(item => {
+  const [m,price] = item.split(":");
+  const name = brand+" "+m;
+  if (phones.some(p => p.name === name)) return;
+  const img = (brand==="Redmi" ? "xiaomi-redmi" : brand.toLowerCase())+"-"+m.toLowerCase().replace(/ /g,"-")+".jpg";
+  phones.push({name, brand, price:+price, ram:"", display:"", img});
+}));
+const a15 = phones.map(p=>p.name).lastIndexOf("Samsung Galaxy A15");
+if (a15 !== phones.findIndex(p=>p.name==="Samsung Galaxy A15")) phones.splice(a15,1);
+fillCompare();
+renderPhones();
+</script>
 </body>
 </html>
