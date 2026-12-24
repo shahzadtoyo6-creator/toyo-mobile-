@@ -516,4 +516,36 @@ document.querySelector('.hero').insertAdjacentHTML('afterend',
   `<div class="strip"><h2>🔥 Trending Mobiles</h2><div class="row">${cards}</div><h2>Top Brands</h2><div class="row">${brands}</div></div>`);
 })();
 </script>
+   <style>
+.hi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.hi div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px}
+.hi small{display:block;color:var(--rain);font-weight:bold}
+.cmp{table-layout:fixed;margin-top:14px}
+.cmp td,.cmp th{font-size:11px;padding:8px 4px;border:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
+.cmp td:first-child{width:28%;font-weight:bold}
+.cmp img{width:100%;height:100px;object-fit:contain}
+</style>
+<script>
+const oldOpen=openDetails;
+openDetails=function(i){
+  oldOpen(i);
+  const p=phones[i];
+  const hi=[['Processor',p.processor],['Display',p.display],['Camera',p.camera],['Battery',p.battery]]
+    .filter(x=>x[1]&&x[1]!=='N/A').map(x=>`<div><small>${x[0]}</small>${x[1]}</div>`).join('');
+  document.getElementById('dPrice').insertAdjacentHTML('beforeend',
+    `<div class="hi" style="color:#111;font-weight:normal">${hi}</div><button class="btn view" onclick="addCompare(${i})">Compare</button>`);
+};
+function addCompare(i){
+  c1.value=i; closeDetails();
+  document.querySelector('.compare').scrollIntoView({behavior:'smooth'});
+}
+comparePhones=function(){
+  const out=document.getElementById('compareResult');
+  if(!c1.value||!c2.value||c1.value===c2.value){out.innerHTML='Do alag phones select karein.';return;}
+  const a=phones[c1.value],b=phones[c2.value];
+  const rows=[['RAM','ram'],['Display','display'],['Processor','processor'],['Camera','camera'],['Front','front'],['Battery','battery'],['Charging','charging'],['OS','os']]
+    .map(([l,k])=>`<tr><td>${l}</td><td>${a[k]||'-'}</td><td>${b[k]||'-'}</td></tr>`).join('');
+  out.innerHTML=`<table class="cmp"><tr><td></td>${[a,b].map(p=>`<th>${imgTag(p)}<br>${p.name}<br>Rs. ${p.price.toLocaleString()}</th>`).join('')}</tr>${rows}</table>`;
+};
+</script>
 </html>
