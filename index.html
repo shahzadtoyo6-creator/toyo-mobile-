@@ -681,4 +681,24 @@ document.querySelector('.bar').appendChild(b);
 paint();
 })();
 </script>
+   <style>
+.wa{display:block;text-align:center;background:#128c4a;color:#fff;padding:11px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
+.about{margin:20px 12px;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7}
+.about h2{margin:0;font-size:18px;color:var(--rain)}
+</style>
+<script>
+(()=>{
+const a=document.createElement('a');
+a.className='wa';
+a.target='_blank';
+a.textContent='Share on WhatsApp';
+document.getElementById('dTable').after(a);
+new MutationObserver(()=>{
+  const text=dName.textContent+' - '+dPrice.firstChild.textContent+'\n'+location.href;
+  a.href='https://wa.me/?text='+encodeURIComponent(text);
+}).observe(document.getElementById('dTable'),{childList:true});
+document.querySelector('footer').insertAdjacentHTML('beforebegin',
+ '<section class="about"><h2>About Us</h2>TOYO Mobile par Pakistan mein mobile phones ki qeematein aur specifications dekhein aur compare karein. Qeematein andazan hain, khareedne se pehle dukaan se confirm karein.</section>');
+})();
+</script>
 </html>
