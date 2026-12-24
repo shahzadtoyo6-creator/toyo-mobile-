@@ -701,4 +701,20 @@ document.querySelector('footer').insertAdjacentHTML('beforebegin',
  '<section class="about"><h2>About Us</h2>TOYO Mobile par Pakistan mein mobile phones ki qeematein aur specifications dekhein aur compare karein. Qeematein andazan hain, khareedne se pehle dukaan se confirm karein.</section>');
 })();
 </script>
+   <style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.chips button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--rain);border-radius:20px;background:#fff;color:var(--rain);font-weight:bold}
+.promo{margin:20px 12px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#06164a,#0a52d6);color:#fff}
+.promo h2{margin:0 0 6px;font-size:18px}
+.promo button{background:#fff;color:#0a52d6;border:0;border-radius:8px;padding:10px 16px;font-weight:bold}
+</style>
+<script>
+(()=>{
+const chips=[30000,50000,80000,150000].map(v=>
+ `<button onclick="budget.value='${v}';renderPhones();listTitle.scrollIntoView({behavior:'smooth'})">Under ${v.toLocaleString()}</button>`).join('');
+document.querySelector('.hero').insertAdjacentHTML('afterend',`<div class="chips">${chips}</div>`);
+document.querySelector('.compare').insertAdjacentHTML('beforebegin',
+ `<div class="promo"><h2>Compare. Decide. Buy the Best.</h2><p>Do phones side by side dekhein.</p><button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare Now</button></div>`);
+})();
+</script>
 </html>
