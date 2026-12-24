@@ -468,4 +468,30 @@ fillCompare();
 renderPhones();
 </script>
 </body>
+   <style>
+:root{--rain:#0a52d6}
+.hero{background:#eef4ff;padding:22px 16px}
+.hero h1{margin:0;font-size:30px;color:#111}
+.hero h1 span{color:var(--rain)}
+.hero p{font-size:13px;color:#4a5270}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;background:#fff;border-top:1px solid var(--line)}
+.bar button{flex:1;border:0;background:none;padding:12px 0;font-size:12px;font-weight:bold;color:var(--rain)}
+body{padding-bottom:55px}
+.card{box-shadow:0 3px 12px #0a2a7a14}
+@media(max-width:700px){
+.layout{grid-template-columns:minmax(0,1fr)}
+.sidebar{position:static;display:flex;gap:6px;overflow-x:auto}
+.sidebar h3{display:none}
+.sidebar .brand-btn{width:auto;flex-shrink:0;margin:0;padding:10px 14px}
+}
+</style>
+<nav class="bar">
+<button onclick="scrollTo({top:0,behavior:'smooth'})">Home</button>
+<button onclick="listTitle.scrollIntoView({behavior:'smooth'})">Mobiles</button>
+<button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare</button>
+<button onclick="search.focus()">Search</button>
+</nav>
+<script>
+document.querySelector('header').insertAdjacentHTML('afterend','<div class="hero"><h1>Find. Compare.<br><span>Buy Smart.</span></h1><p>Latest mobile prices and specifications in Pakistan.</p></div>');
+</script>
 </html>
