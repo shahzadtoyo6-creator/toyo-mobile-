@@ -494,4 +494,26 @@ body{padding-bottom:55px}
 <script>
 document.querySelector('header').insertAdjacentHTML('afterend','<div class="hero"><h1>Find. Compare.<br><span>Buy Smart.</span></h1><p>Latest mobile prices and specifications in Pakistan.</p></div>');
 </script>
+   <style>
+.strip{padding:0 12px}
+.strip h2{font-size:18px;color:#111}
+.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.row .card{flex:0 0 140px;padding:8px;font-size:12px}
+.row .art{height:120px}
+.row b{display:block;color:var(--rain);margin-top:4px}
+.tile{flex:0 0 auto;padding:16px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#0a2a7a;font-weight:900}
+</style>
+<script>
+(()=>{
+const top5=["Samsung Galaxy S26 Ultra","Samsung Galaxy A57","Infinix Note 60 Pro","Infinix Hot 70","Vivo Y28"];
+const cards=top5.map(n=>{
+  const i=phones.findIndex(p=>p.name===n), p=phones[i];
+  return p?`<div class="card" onclick="openDetails(${i})"><div class="art">${imgTag(p)}</div>${p.name}<b>Rs. ${p.price.toLocaleString()}</b></div>`:'';
+}).join('');
+const brands=["Samsung","Infinix","OPPO","Vivo","Tecno","Redmi","Realme"].map(b=>
+  `<button class="tile" onclick="chooseBrand('${b}');listTitle.scrollIntoView({behavior:'smooth'})">${b}</button>`).join('');
+document.querySelector('.hero').insertAdjacentHTML('afterend',
+  `<div class="strip"><h2>🔥 Trending Mobiles</h2><div class="row">${cards}</div><h2>Top Brands</h2><div class="row">${brands}</div></div>`);
+})();
+</script>
 </html>
