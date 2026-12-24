@@ -3,64 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100b20">
+<meta name="theme-color" content="#ffffff">
 <title>TOYO MOBILE Pakistan</title>
 <style>
-:root{--bg:#0b0912;--panel:#171321;--line:#392b48;--rain:#bd65ff}
+:root{--line:#dde3f0;--rain:#0a2a7a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
-@keyframes rainbow{0%{--rain:#ff477e}20%{--rain:#ff9c43}40%{--rain:#e9e94a}60%{--rain:#39dfa5}80%{--rain:#45a8ff}100%{--rain:#bd65ff}}
-body{animation:rainbow 12s linear infinite}
-header{text-align:center;padding:18px 10px;background:#151020;border-bottom:2px solid var(--rain)}
-.logo{font-size:29px;font-weight:900;letter-spacing:2px}
-.logo span{color:var(--rain)}
-header p{font-size:12px;color:#c9bed6}
+body{margin:0;background:#fff;color:#111;font-family:Arial,sans-serif}
+header{text-align:center;padding:18px 10px;border-bottom:2px solid var(--rain)}
+header img{width:180px;max-width:60%;border-radius:22px}
+header p,.small,.spec,.note,footer,.empty,.result{font-size:12px;color:#4a5270}
 .container{width:96%;max-width:1250px;margin:auto}
 .layout{display:grid;grid-template-columns:155px minmax(0,1fr);gap:15px;margin:18px auto}
-.sidebar,.compare{background:var(--panel);border:1px solid var(--rain);border-radius:13px;padding:10px}
+.sidebar,.compare{border:1px solid var(--line);border-radius:13px;padding:10px}
 .sidebar{height:max-content;position:sticky;top:5px}
-.sidebar h3{text-align:center;font-size:14px;color:var(--rain)}
-.brand-btn{display:block;width:100%;padding:12px 2px;margin:7px 0;background:#211a2d;color:white;border:1px solid var(--rain);border-radius:9px;font-size:11px;font-weight:bold;cursor:pointer}
-.brand-btn.active,.brand-btn:hover{background:var(--rain);color:#140c20}
+.sidebar h3,.section-title h2{color:var(--rain);font-size:15px;text-align:center}
+.brand-btn{display:block;width:100%;padding:12px 2px;margin:7px 0;background:#fff;color:#111;border:1px solid var(--rain);border-radius:9px;font-size:11px;font-weight:bold}
+.brand-btn.active,.brand-btn:hover,.btn{background:var(--rain);color:#fff}
 .main{min-width:0}
-.heading{text-align:center;padding:15px 5px;font-size:20px;font-weight:900;border-radius:12px;background:linear-gradient(100deg,#20152e,var(--rain),#20152e)}
+.heading{text-align:center;padding:15px 5px;font-size:20px;font-weight:900;color:var(--rain);border:1px solid var(--line);border-radius:12px}
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin:12px 0 20px}
-input,select{width:100%;padding:12px;background:#171321;border:1px solid var(--line);border-radius:9px;color:white;font-size:14px;min-width:0}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin:18px 0 12px}
-.section-title h2{font-size:18px;color:var(--rain)}
-.small{font-size:12px;color:#c5b8d2}
+input,select{width:100%;min-width:0;padding:12px;background:#fff;color:#111;border:1px solid var(--line);border-radius:9px}
+.section-title{display:flex;justify-content:space-between;align-items:center}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.card{border:1px solid var(--line);background:var(--panel);border-radius:13px;overflow:hidden;cursor:pointer;min-width:0}
-.card:hover{border-color:var(--rain);transform:translateY(-2px)}
-.art{height:165px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse,#39234b,#171321 75%);padding:8px}
+.card{border:1px solid var(--line);border-radius:13px;overflow:hidden;cursor:pointer;min-width:0}
+.art{height:165px;padding:8px}
 .art img{width:100%;height:100%;object-fit:contain}
-.card-body{padding:10px}
-.card h3{font-size:14px;line-height:1.4;margin:0 0 6px}
+.card-body,.modal-body{padding:10px}
+.card h3{font-size:14px;margin:0 0 6px}
 .price{font-size:17px;font-weight:bold;color:var(--rain);margin:8px 0}
-.spec{font-size:11px;line-height:1.7;color:#c6b9d0}
-.btn{border:0;border-radius:8px;background:var(--rain);color:#140c20;font-weight:bold;padding:10px;cursor:pointer}
+.btn{border:0;border-radius:8px;font-weight:bold;padding:10px}
 .view{width:100%;margin-top:10px}
-.empty{display:none;padding:25px;text-align:center;color:#c5b8d2}
-.compare{margin:25px 0;padding:15px;border-color:var(--line)}
+.empty{display:none;text-align:center;padding:25px}
+.compare{margin:25px 0}
 .compare select{margin:7px 0 12px}
-.result{font-size:13px;line-height:1.8;color:#d6c9e2;overflow-wrap:anywhere}
-.modal{display:none;position:fixed;inset:0;z-index:5;overflow-y:auto;padding:12px;background:#05030cef}
-.modal-box{max-width:650px;margin:15px auto;background:var(--panel);border:1px solid var(--rain);border-radius:14px;overflow:hidden}
-.modal-head{padding:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:#21182c}
-.modal-head h2{font-size:19px;margin:0}
-.close{font-size:22px;background:#3a2a48;color:white;border:0;border-radius:7px;padding:4px 12px}
-.modal-body{padding:15px}
+.modal{display:none;position:fixed;inset:0;z-index:5;overflow-y:auto;padding:12px;background:#fff}
+.modal-box{max-width:650px;margin:15px auto;border:1px solid var(--line);border-radius:14px}
+.modal-head{padding:14px;display:flex;justify-content:space-between;align-items:center}
+.close{font-size:22px;background:#eef1f8;border:0;border-radius:7px;padding:4px 12px}
 .modal-body .art{height:230px}
-table{width:100%;border-collapse:collapse;margin-top:12px}
+table{width:100%;border-collapse:collapse}
 td{font-size:13px;padding:10px 5px;border-bottom:1px solid var(--line);vertical-align:top}
-td:first-child{width:38%;color:#d2b5ed}
-.note{font-size:11px;line-height:1.6;color:#c6b9d0;margin-top:14px}
-footer{text-align:center;padding:22px 8px;border-top:1px solid var(--line);font-size:12px;color:#c6b9d0}
+td:first-child{width:38%;color:var(--rain)}
+footer{text-align:center;padding:22px 8px;border-top:1px solid var(--line)}
 @media(max-width:700px){
 .layout{grid-template-columns:83px minmax(0,1fr);gap:8px}
 .sidebar{padding:5px}
-.sidebar h3{font-size:11px}
-.brand-btn{font-size:9px;padding:12px 1px;overflow-wrap:anywhere}
+.brand-btn{font-size:9px;overflow-wrap:anywhere}
 .filters{grid-template-columns:1fr}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .art{height:125px}
@@ -69,7 +57,7 @@ footer{text-align:center;padding:22px 8px;border-top:1px solid var(--line);font-
 </head>
 <body>
 <header>
-<div class="logo">TOYO <span>MOBILE</span></div>
+<img src="toyo-logo.png" alt="TOYO MOBILE">
 <p>PAKISTAN MOBILE PRICES &amp; SPECIFICATIONS</p>
 </header>
 <div class="container layout">
