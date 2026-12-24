@@ -727,4 +727,17 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const show=openDetails;
+openDetails=function(i){
+  show(i);
+  const p=phones[i];
+  if(!p.processor){
+    document.getElementById('dPrice').insertAdjacentHTML('beforeend',
+      `<a class="btn view" style="display:block;text-align:center;text-decoration:none;font-size:14px" target="_blank" href="https://www.gsmarena.com/res.php3?sSearch=${encodeURIComponent(p.name)}">Full Specs dekhein</a>`);
+  }
+};
+})();
+</script>
 </html>
