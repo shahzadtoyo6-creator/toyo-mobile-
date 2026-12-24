@@ -599,4 +599,86 @@ const links=["Samsung","Infinix","OPPO","Vivo","Tecno","Redmi","Realme"].map(b=>
 document.querySelector('footer').insertAdjacentHTML('beforeend',`<div class="links">${links}</div>© 2026 TOYO Mobile`);
 })();
 </script>
+   <style>
+.card{position:relative}
+.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
+</style>
+<script>
+(()=>{
+let saved=[], only=false;
+try{saved=JSON.parse(localStorage.getItem('toyoSaved'))||[];}catch(e){}
+function paint(){
+  [...grid.children].forEach(c=>{
+    const n=c.querySelector('h3').textContent;
+    let h=c.querySelector('.heart');
+    if(!h){
+      h=document.createElement('button');
+      h.className='heart';
+      h.onclick=e=>{
+        e.stopPropagation();
+        saved=saved.includes(n)?saved.filter(x=>x!==n):[...saved,n];
+        try{localStorage.setItem('toyoSaved',JSON.stringify(saved));}catch(err){}
+        paint();
+      };
+      c.appendChild(h);
+    }
+    h.textContent=saved.includes(n)?'♥':'♡';
+    c.style.display=only&&!saved.includes(n)?'none':'';
+  });
+  count.textContent=[...grid.children].filter(c=>!c.style.display).length+' phones';
+}
+new MutationObserver(paint).observe(grid,{childList:true});
+const b=document.createElement('button');
+b.textContent='♡ Saved';
+b.onclick=()=>{
+  only=!only;
+  b.textContent=only?'All phones':'♡ Saved';
+  chooseBrand(''); paint();
+  listTitle.scrollIntoView({behavior:'smooth'});
+};
+document.querySelector('.bar').appendChild(b);
+paint();
+})();
+</script>
+   <style>
+.card{position:relative}
+.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
+</style>
+<script>
+(()=>{
+let saved=[], only=false;
+try{saved=JSON.parse(localStorage.getItem('toyoSaved'))||[];}catch(e){}
+function paint(){
+  [...grid.children].forEach(c=>{
+    const n=c.querySelector('h3').textContent;
+    let h=c.querySelector('.heart');
+    if(!h){
+      h=document.createElement('button');
+      h.className='heart';
+      h.onclick=e=>{
+        e.stopPropagation();
+        saved=saved.includes(n)?saved.filter(x=>x!==n):[...saved,n];
+        try{localStorage.setItem('toyoSaved',JSON.stringify(saved));}catch(err){}
+        paint();
+      };
+      c.appendChild(h);
+    }
+    h.textContent=saved.includes(n)?'♥':'♡';
+    c.style.display=only&&!saved.includes(n)?'none':'';
+  });
+  count.textContent=[...grid.children].filter(c=>!c.style.display).length+' phones';
+}
+new MutationObserver(paint).observe(grid,{childList:true});
+const b=document.createElement('button');
+b.textContent='♡ Saved';
+b.onclick=()=>{
+  only=!only;
+  b.textContent=only?'All phones':'♡ Saved';
+  chooseBrand(''); paint();
+  listTitle.scrollIntoView({behavior:'smooth'});
+};
+document.querySelector('.bar').appendChild(b);
+paint();
+})();
+</script>
 </html>
