@@ -753,4 +753,41 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const s={display:"6.75-inch LCD, 120Hz",network:"4G"};
+const p6={display:"6.57-inch, 120Hz",camera:"50MP",battery:"7000mAh",charging:"80W"};
+const data={
+"OPPO A5i":{ram:"4GB RAM · 64GB",display:"6.67-inch LCD, 90Hz",processor:"Snapdragon 6s 4G Gen1",camera:"8MP",front:"5MP",battery:"5100mAh",charging:"45W",network:"4G"},
+"OPPO A6x":{...s,ram:"4GB RAM · 64GB",processor:"Snapdragon 685",camera:"13MP",front:"5MP",battery:"6500mAh"},
+"OPPO A6k":{...s,display:"6.75-inch, 120Hz",ram:"4GB RAM · 128GB",front:"5MP",battery:"6500mAh"},
+"OPPO A6c":{...s,ram:"4GB RAM · 64GB",processor:"Unisoc T7250",camera:"13MP",battery:"7000mAh",charging:"15W",os:"Android 15"},
+"OPPO A6":{...s,ram:"8GB RAM · 128GB",processor:"Snapdragon 685",camera:"50MP",front:"8MP",battery:"7000mAh",charging:"45W",os:"Android 15"},
+"OPPO A6s":{...s,processor:"Snapdragon 685",camera:"50MP",battery:"7000mAh",charging:"80W"},
+"OPPO A6 Pro":{...p6,ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Helio G100",network:"4G"},
+"OPPO A6s Pro":{...p6,processor:"Helio G100 Max"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const a={display:"6.67-inch LCD, 90Hz",processor:"Snapdragon 6s 4G Gen1",charging:"45W",os:"Android 15",network:"4G"};
+const data={
+"OPPO A5":{...a,ram:"6GB RAM · 128GB",camera:"50MP",battery:"6000mAh"},
+"OPPO A5x":{...a,ram:"4GB RAM · 64GB",camera:"32MP",battery:"6000mAh"},
+"OPPO A5 Pro":{...a,display:"",ram:"8GB RAM · 128GB",camera:"50MP",battery:"5800mAh"},
+"OPPO Reno 13F":{ram:"8GB RAM · 256GB",display:"6.67-inch AMOLED",processor:"Helio G100",camera:"50MP",battery:"5800mAh",charging:"45W",network:"4G"},
+"OPPO Reno 13":{ram:"8GB RAM · 256GB",display:"6.59-inch AMOLED",processor:"Dimensity 8350",camera:"50MP",front:"50MP",battery:"5600mAh",charging:"80W",network:"5G"},
+"OPPO Reno 14F":{ram:"8GB RAM · 256GB",display:"6.57-inch",processor:"Snapdragon 6 Gen 1",network:"5G"},
+"OPPO Reno 16F":{ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Dimensity 7300-Energy",camera:"50MP triple",front:"50MP",battery:"7000mAh",charging:"80W",os:"Android 16",network:"5G"},
+"OPPO Reno 16":{ram:"12GB RAM · 256GB",display:"6.32-inch AMOLED, 120Hz",processor:"Snapdragon 7 Gen 4",camera:"50MP triple",front:"50MP",battery:"6700mAh",charging:"80W",os:"Android 16",network:"5G"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
 </html>
