@@ -548,4 +548,31 @@ comparePhones=function(){
   out.innerHTML=`<table class="cmp"><tr><td></td>${[a,b].map(p=>`<th>${imgTag(p)}<br>${p.name}<br>Rs. ${p.price.toLocaleString()}</th>`).join('')}</tr>${rows}</table>`;
 };
 </script>
+   <script>
+(()=>{
+history.scrollRestoration='manual';
+history.replaceState({brand:''},'');
+const showBrand=chooseBrand, showDetails=openDetails, hide=closeDetails;
+let cur='';
+chooseBrand=function(b){
+  if(b!==cur){cur=b; history.pushState({brand:b},'');}
+  showBrand(b);
+};
+syncBrand=function(){chooseBrand(document.getElementById('brand').value);};
+openDetails=function(i){
+  showDetails(i);
+  history.pushState({brand:cur,phone:i},'');
+};
+closeDetails=function(){
+  if(history.state && history.state.phone!==undefined) history.back();
+  else hide();
+};
+window.addEventListener('popstate',e=>{
+  const s=e.state||{brand:''};
+  cur=s.brand;
+  showBrand(cur);
+  if(s.phone===undefined) hide(); else showDetails(s.phone);
+});
+})();
+</script>
 </html>
