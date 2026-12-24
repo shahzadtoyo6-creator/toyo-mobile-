@@ -717,4 +717,14 @@ document.querySelector('.compare').insertAdjacentHTML('beforebegin',
  `<div class="promo"><h2>Compare. Decide. Buy the Best.</h2><p>Do phones side by side dekhein.</p><button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare Now</button></div>`);
 })();
 </script>
+   <script>
+(()=>{
+const data={
+"Redmi 15C":{price:46999,ram:"4GB RAM · 128GB",display:"6.9-inch IPS LCD, 120Hz",processor:"Helio G81 Ultra",camera:"50MP",front:"8MP",battery:"6000mAh",charging:"33W",os:"Android 15",network:"4G",sim:"Dual SIM",weight:"205g",release:"2025"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
 </html>
