@@ -740,4 +740,17 @@ openDetails=function(i){
 };
 })();
 </script>
+   <script>
+(()=>{
+const c={os:"Android 16",charging:"80W",network:"5G",front:"50MP",release:"2026"};
+const data={
+"OPPO Reno 15 Pro":{...c,ram:"12GB RAM · 512GB",display:"6.32-inch AMOLED, 120Hz",processor:"Dimensity 8450",camera:"200MP triple",battery:"6200mAh"},
+"OPPO Reno 15":{...c,ram:"12GB RAM · 512GB",display:"6.59-inch AMOLED, 120Hz",processor:"Snapdragon 7 Gen 4",camera:"50MP triple",battery:"6500mAh"},
+"OPPO Reno 15F":{...c,ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Snapdragon 6 Gen 1",camera:"50MP",battery:"7000mAh"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
 </html>
