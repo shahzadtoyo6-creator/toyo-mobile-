@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>TOYO MOBILE Pakistan</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
 <style>
 :root{--line:#dde3f0;--rain:#0a2a7a}
 *{box-sizing:border-box}
@@ -54,10 +55,6 @@ footer{text-align:center;padding:22px 8px;border-top:1px solid var(--line)}
 .art{height:125px}
 }
 </style>
-</head>
-<body>
-<header>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
 <style>
 header{display:flex;align-items:center;gap:12px;padding:10px 14px;text-align:left}
 header img{width:64px;height:64px;max-width:none;border-radius:14px;flex-shrink:0}
@@ -65,6 +62,69 @@ header img{width:64px;height:64px;max-width:none;border-radius:14px;flex-shrink:
 .brand-name span{color:#00a8e8}
 header p{margin:4px 0 0;font-size:10px}
 </style>
+<style>
+:root{--rain:#0a52d6}
+.hero{background:#eef4ff;padding:22px 16px}
+.hero h1{margin:0;font-size:30px;color:#111}
+.hero h1 span{color:var(--rain)}
+.hero p{font-size:13px;color:#4a5270}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;background:#fff;border-top:1px solid var(--line)}
+.bar button{flex:1;border:0;background:none;padding:12px 0;font-size:12px;font-weight:bold;color:var(--rain)}
+body{padding-bottom:55px}
+.card{box-shadow:0 3px 12px #0a2a7a14}
+@media(max-width:700px){
+.layout{grid-template-columns:minmax(0,1fr)}
+.sidebar{position:static;display:flex;gap:6px;overflow-x:auto}
+.sidebar h3{display:none}
+.sidebar .brand-btn{width:auto;flex-shrink:0;margin:0;padding:10px 14px}
+}
+</style>
+<style>
+.strip{padding:0 12px}
+.strip h2{font-size:18px;color:#111}
+.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.row .card{flex:0 0 140px;padding:8px;font-size:12px}
+.row .art{height:120px}
+.row b{display:block;color:var(--rain);margin-top:4px}
+.tile{flex:0 0 auto;padding:16px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#0a2a7a;font-weight:900}
+</style>
+<style>
+.hi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.hi div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px}
+.hi small{display:block;color:var(--rain);font-weight:bold}
+.cmp{table-layout:fixed;margin-top:14px}
+.cmp td,.cmp th{font-size:11px;padding:8px 4px;border:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
+.cmp td:first-child{width:28%;font-weight:bold}
+.cmp img{width:100%;height:100px;object-fit:contain}
+</style>
+<style>
+footer{background:#0f172a;color:#cbd5e1;border:0;margin-top:20px}
+footer strong{font-size:18px;color:#fff}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
+.links button{background:none;border:1px solid #334155;border-radius:8px;color:#fff;padding:8px 12px}
+#sort{margin-bottom:12px}
+</style>
+<style>
+.card{position:relative}
+.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
+</style>
+<style>
+.wa{display:block;text-align:center;background:#128c4a;color:#fff;padding:11px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
+.about{margin:20px 12px;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7}
+.about h2{margin:0;font-size:18px;color:var(--rain)}
+</style>
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.chips button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--rain);border-radius:20px;background:#fff;color:var(--rain);font-weight:bold}
+.promo{margin:20px 12px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#06164a,#0a52d6);color:#fff}
+.promo h2{margin:0 0 6px;font-size:18px}
+.promo button{background:#fff;color:#0a52d6;border:0;border-radius:8px;padding:10px 16px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+
+
 <img src="toyo-logo.png" alt="TOYO MOBILE">
 <div>
 <div class="brand-name">TOYO <span>MOBILE</span></div>
@@ -110,6 +170,12 @@ header p{margin:4px 0 0;font-size:10px}
 <div class="modal-body"><div id="dArt"></div><div class="price" id="dPrice"></div><table id="dTable"></table><div class="note">Prices and specifications may vary by variant and region.</div></div>
 </div>
 </div>
+<nav class="bar">
+<button onclick="scrollTo({top:0,behavior:'smooth'})">Home</button>
+<button onclick="listTitle.scrollIntoView({behavior:'smooth'})">Mobiles</button>
+<button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare</button>
+<button onclick="search.focus()">Search</button>
+</nav>
 <script>
 /* Har phone ki "img" line us phone ki GSMArena image ka naam hai.
    Agar wo na chale to images/<naam> try hoga, phir phone icon. */
@@ -292,8 +358,6 @@ const phones = [
    img:"infinix-note-50.jpg"},
   {name:"Infinix Hot 50",brand:"Infinix",price:39999,ram:"8GB RAM · 128GB",display:"6.78-inch FHD+ LCD, 120Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G99",charging:"18W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Green, Blue",release:"2024",weight:"199g",
    img:"infinix-hot-50.jpg"},
-  {name:"Samsung Galaxy A15",brand:"Samsung",price:54499,ram:"8GB RAM · 256GB",display:"6.5-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP",front:"13MP",processor:"Helio G99",charging:"25W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Blue, Light Blue",release:"2023",weight:"200g",
-   img:"samsung-galaxy-a15-lte-.jpg"},
   {name:"Vivo Y28",brand:"Vivo",price:45999,ram:"8GB RAM · 128GB",display:"6.68-inch LCD, 90Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Helio G85",charging:"44W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Green",release:"2024",weight:"199g",
    img:"vivo-y28-4g.jpg"},
   {name:"Tecno Spark 20",brand:"Tecno",price:34999,ram:"8GB RAM · 256GB",display:"6.56-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"32MP",processor:"Helio G85",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",colors:"Black, Green, Blue",release:"2024",weight:"188g",
@@ -447,12 +511,12 @@ phones.forEach(p => { if(FIX[p.img]) p.img = FIX[p.img]; });
 
 renderPhones();
 </script>
-   <script>
+<script>
 const MORE = {
 OPPO:"A5i:30999,A5x:31999,A6x:33999,A5:42999,A6c:46999,A5 Pro:54999,A6k:56999,A6:74999,A6 Pro:74999,Reno 13F:79999,A6s:99999,Reno 14F:99999,A6s Pro:119999,Reno 15F:134999,Reno 13:149999,Reno 16F:179999,Reno 15:189999,Reno 16:219999,Reno 15 Pro:249999",
 Vivo:"Y04:30999,Y19s:36999,Y05:44999,Y31d:69999,V50 Lite:73999,V60 Lite:76999,V40e:99999,Y500:99999,V70 FE:124999,V50:139999,V40:139999,V80 Lite:145999,V60:149999,X200 FE:219999,X300 FE:269999,X200 Pro:329999,X300 Pro:349999,X Fold5:569999",
 Tecno:"Spark Go 2:26999,Spark 40C:29999,Spark 40:43999,Camon 40:57999,Spark 50:60999,Spark 40 Pro Plus:65999,Camon 50:89999,Camon 50 Ultra:119999",
-Redmi:"15C:39999,15:54999,Note 14:57999,Note 15:69999,Note 15 Pro:82999",
+Redmi:"15C:46999,15:54999,Note 14:57999,Note 15:69999,Note 15 Pro:82999",
 Realme:"Note 60:24999,C61:30999,C100i:34999,Note 70:39999,C71:44999,C75x:49999,C85:59999,C85 Pro:64999,14T:79999,15T:89999,14:99999,15:119999,16:129999,15 Pro:159999,16 Pro:169999,GT 7T:169999,GT 7:199999"
 };
 Object.entries(MORE).forEach(([brand,list]) => list.split(",").forEach(item => {
@@ -462,47 +526,12 @@ Object.entries(MORE).forEach(([brand,list]) => list.split(",").forEach(item => {
   const img = (brand==="Redmi" ? "xiaomi-redmi" : brand.toLowerCase())+"-"+m.toLowerCase().replace(/ /g,"-")+".jpg";
   phones.push({name, brand, price:+price, ram:"", display:"", img});
 }));
-const a15 = phones.map(p=>p.name).lastIndexOf("Samsung Galaxy A15");
-if (a15 !== phones.findIndex(p=>p.name==="Samsung Galaxy A15")) phones.splice(a15,1);
 fillCompare();
 renderPhones();
 </script>
-</body>
-   <style>
-:root{--rain:#0a52d6}
-.hero{background:#eef4ff;padding:22px 16px}
-.hero h1{margin:0;font-size:30px;color:#111}
-.hero h1 span{color:var(--rain)}
-.hero p{font-size:13px;color:#4a5270}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;background:#fff;border-top:1px solid var(--line)}
-.bar button{flex:1;border:0;background:none;padding:12px 0;font-size:12px;font-weight:bold;color:var(--rain)}
-body{padding-bottom:55px}
-.card{box-shadow:0 3px 12px #0a2a7a14}
-@media(max-width:700px){
-.layout{grid-template-columns:minmax(0,1fr)}
-.sidebar{position:static;display:flex;gap:6px;overflow-x:auto}
-.sidebar h3{display:none}
-.sidebar .brand-btn{width:auto;flex-shrink:0;margin:0;padding:10px 14px}
-}
-</style>
-<nav class="bar">
-<button onclick="scrollTo({top:0,behavior:'smooth'})">Home</button>
-<button onclick="listTitle.scrollIntoView({behavior:'smooth'})">Mobiles</button>
-<button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare</button>
-<button onclick="search.focus()">Search</button>
-</nav>
 <script>
 document.querySelector('header').insertAdjacentHTML('afterend','<div class="hero"><h1>Find. Compare.<br><span>Buy Smart.</span></h1><p>Latest mobile prices and specifications in Pakistan.</p></div>');
 </script>
-   <style>
-.strip{padding:0 12px}
-.strip h2{font-size:18px;color:#111}
-.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
-.row .card{flex:0 0 140px;padding:8px;font-size:12px}
-.row .art{height:120px}
-.row b{display:block;color:var(--rain);margin-top:4px}
-.tile{flex:0 0 auto;padding:16px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#0a2a7a;font-weight:900}
-</style>
 <script>
 (()=>{
 const top5=["Samsung Galaxy S26 Ultra","Samsung Galaxy A57","Infinix Note 60 Pro","Infinix Hot 70","Vivo Y28"];
@@ -516,15 +545,6 @@ document.querySelector('.hero').insertAdjacentHTML('afterend',
   `<div class="strip"><h2>🔥 Trending Mobiles</h2><div class="row">${cards}</div><h2>Top Brands</h2><div class="row">${brands}</div></div>`);
 })();
 </script>
-   <style>
-.hi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
-.hi div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px}
-.hi small{display:block;color:var(--rain);font-weight:bold}
-.cmp{table-layout:fixed;margin-top:14px}
-.cmp td,.cmp th{font-size:11px;padding:8px 4px;border:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
-.cmp td:first-child{width:28%;font-weight:bold}
-.cmp img{width:100%;height:100px;object-fit:contain}
-</style>
 <script>
 const oldOpen=openDetails;
 openDetails=function(i){
@@ -548,7 +568,7 @@ comparePhones=function(){
   out.innerHTML=`<table class="cmp"><tr><td></td>${[a,b].map(p=>`<th>${imgTag(p)}<br>${p.name}<br>Rs. ${p.price.toLocaleString()}</th>`).join('')}</tr>${rows}</table>`;
 };
 </script>
-   <script>
+<script>
 (()=>{
 history.scrollRestoration='manual';
 history.replaceState({brand:''},'');
@@ -575,13 +595,6 @@ window.addEventListener('popstate',e=>{
 });
 })();
 </script>
-   <style>
-footer{background:#0f172a;color:#cbd5e1;border:0;margin-top:20px}
-footer strong{font-size:18px;color:#fff}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
-.links button{background:none;border:1px solid #334155;border-radius:8px;color:#fff;padding:8px 12px}
-#sort{margin-bottom:12px}
-</style>
 <script>
 (()=>{
 document.querySelector('.filters').insertAdjacentHTML('afterend',
@@ -599,10 +612,6 @@ const links=["Samsung","Infinix","OPPO","Vivo","Tecno","Redmi","Realme"].map(b=>
 document.querySelector('footer').insertAdjacentHTML('beforeend',`<div class="links">${links}</div>© 2026 TOYO Mobile`);
 })();
 </script>
-   <style>
-.card{position:relative}
-.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
-</style>
 <script>
 (()=>{
 let saved=[], only=false;
@@ -640,52 +649,6 @@ document.querySelector('.bar').appendChild(b);
 paint();
 })();
 </script>
-   <style>
-.card{position:relative}
-.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
-</style>
-<script>
-(()=>{
-let saved=[], only=false;
-try{saved=JSON.parse(localStorage.getItem('toyoSaved'))||[];}catch(e){}
-function paint(){
-  [...grid.children].forEach(c=>{
-    const n=c.querySelector('h3').textContent;
-    let h=c.querySelector('.heart');
-    if(!h){
-      h=document.createElement('button');
-      h.className='heart';
-      h.onclick=e=>{
-        e.stopPropagation();
-        saved=saved.includes(n)?saved.filter(x=>x!==n):[...saved,n];
-        try{localStorage.setItem('toyoSaved',JSON.stringify(saved));}catch(err){}
-        paint();
-      };
-      c.appendChild(h);
-    }
-    h.textContent=saved.includes(n)?'♥':'♡';
-    c.style.display=only&&!saved.includes(n)?'none':'';
-  });
-  count.textContent=[...grid.children].filter(c=>!c.style.display).length+' phones';
-}
-new MutationObserver(paint).observe(grid,{childList:true});
-const b=document.createElement('button');
-b.textContent='♡ Saved';
-b.onclick=()=>{
-  only=!only;
-  b.textContent=only?'All phones':'♡ Saved';
-  chooseBrand(''); paint();
-  listTitle.scrollIntoView({behavior:'smooth'});
-};
-document.querySelector('.bar').appendChild(b);
-paint();
-})();
-</script>
-   <style>
-.wa{display:block;text-align:center;background:#128c4a;color:#fff;padding:11px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
-.about{margin:20px 12px;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7}
-.about h2{margin:0;font-size:18px;color:var(--rain)}
-</style>
 <script>
 (()=>{
 const a=document.createElement('a');
@@ -701,13 +664,6 @@ document.querySelector('footer').insertAdjacentHTML('beforebegin',
  '<section class="about"><h2>About Us</h2>TOYO Mobile par Pakistan mein mobile phones ki qeematein aur specifications dekhein aur compare karein. Qeematein andazan hain, khareedne se pehle dukaan se confirm karein.</section>');
 })();
 </script>
-   <style>
-.chips{display:flex;gap:8px;overflow-x:auto;padding:12px}
-.chips button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--rain);border-radius:20px;background:#fff;color:var(--rain);font-weight:bold}
-.promo{margin:20px 12px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#06164a,#0a52d6);color:#fff}
-.promo h2{margin:0 0 6px;font-size:18px}
-.promo button{background:#fff;color:#0a52d6;border:0;border-radius:8px;padding:10px 16px;font-weight:bold}
-</style>
 <script>
 (()=>{
 const chips=[30000,50000,80000,150000].map(v=>
@@ -717,17 +673,17 @@ document.querySelector('.compare').insertAdjacentHTML('beforebegin',
  `<div class="promo"><h2>Compare. Decide. Buy the Best.</h2><p>Do phones side by side dekhein.</p><button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare Now</button></div>`);
 })();
 </script>
-   <script>
+<script>
 (()=>{
 const data={
-"Redmi 15C":{price:46999,ram:"4GB RAM · 128GB",display:"6.9-inch IPS LCD, 120Hz",processor:"Helio G81 Ultra",camera:"50MP",front:"8MP",battery:"6000mAh",charging:"33W",os:"Android 15",network:"4G",sim:"Dual SIM",weight:"205g",release:"2025"}
+"Redmi 15C":{ram:"4GB RAM · 128GB",display:"6.9-inch IPS LCD, 120Hz",processor:"Helio G81 Ultra",camera:"50MP",front:"8MP",battery:"6000mAh",charging:"33W",os:"Android 15",network:"4G",sim:"Dual SIM",weight:"205g",release:"2025"}
 };
 phones.forEach(p=>Object.assign(p,data[p.name]||{}));
 renderPhones();
 fillCompare();
 })();
 </script>
-   <script>
+<script>
 (()=>{
 const show=openDetails;
 openDetails=function(i){
@@ -740,7 +696,7 @@ openDetails=function(i){
 };
 })();
 </script>
-   <script>
+<script>
 (()=>{
 const c={os:"Android 16",charging:"80W",network:"5G",front:"50MP",release:"2026"};
 const data={
@@ -753,7 +709,7 @@ renderPhones();
 fillCompare();
 })();
 </script>
-   <script>
+<script>
 (()=>{
 const s={display:"6.75-inch LCD, 120Hz",network:"4G"};
 const p6={display:"6.57-inch, 120Hz",camera:"50MP",battery:"7000mAh",charging:"80W"};
@@ -772,7 +728,7 @@ renderPhones();
 fillCompare();
 })();
 </script>
-   <script>
+<script>
 (()=>{
 const a={display:"6.67-inch LCD, 90Hz",processor:"Snapdragon 6s 4G Gen1",charging:"45W",os:"Android 15",network:"4G"};
 const data={
@@ -790,4 +746,5 @@ renderPhones();
 fillCompare();
 })();
 </script>
+</body>
 </html>
