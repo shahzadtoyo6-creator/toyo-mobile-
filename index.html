@@ -769,5 +769,47 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const K=['ram','display','processor','camera','front','battery','charging','os','network'];
+const T={
+"Vivo Y04":"4GB RAM · 64GB|6.74-inch IPS LCD|Unisoc T7225|13MP||5500mAh|15W|Android 14|4G",
+"Vivo Y05":"|6.74-inch IPS LCD, 120Hz|Unisoc T7225|8MP|5MP|6500mAh|15W|Android 16|4G",
+"Vivo Y19s":"4GB RAM · 128GB|6.68-inch LCD, 90Hz|Unisoc T612|50MP||5500mAh|15W|Android 14|4G",
+"Vivo Y31d":"6GB RAM · 128GB|LCD|Snapdragon 6s Gen 2 4G|||7200mAh|44W|Android 16|4G",
+"Vivo V50 Lite":"|6.77-inch AMOLED|Snapdragon 685|50MP|32MP|6500mAh|||4G",
+"Vivo V60 Lite":"8GB RAM · 256GB|6.77-inch AMOLED, 120Hz|Snapdragon 685|50MP + 8MP|32MP|6500mAh|90W||4G",
+"Vivo V50":"|6.77-inch AMOLED||50MP|50MP|6000mAh|90W||5G",
+"Vivo V60":"|6.77-inch AMOLED|Snapdragon 7 Gen 4|50MP|50MP|6500mAh|90W|Android 15|5G"
+};
+phones.forEach(p=>{
+  if(T[p.name]) T[p.name].split('|').forEach((v,i)=>{ if(v) p[K[i]]=v; });
+});
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const K=['ram','display','processor','camera','front','battery','charging','os','network'];
+const T={
+"Vivo Y500":"6GB RAM · 128GB|6.83-inch AMOLED, 120Hz|Unisoc T7300|50MP||8100mAh|44W||4G",
+"Vivo V40e":"8GB RAM · 256GB|6.77-inch|Dimensity 7300|50MP + 8MP|50MP|5500mAh|80W||5G",
+"Vivo V40":"8GB RAM · 256GB|6.78-inch AMOLED|Snapdragon 7 Gen 3|50MP + 50MP|50MP|5500mAh|80W||5G",
+"Vivo V70 FE":"8GB RAM · 256GB|6.83-inch|Dimensity 7360-Turbo|200MP OIS||7000mAh|90W|Android 16|",
+"Vivo V80 Lite":"|6.83-inch|Dimensity 7360-Turbo|50MP + 2MP|32MP|7050mAh|44W||5G",
+"Vivo X200 FE":"512GB|AMOLED|Dimensity 9300+|50MP||6500mAh|90W||5G",
+"Vivo X300 FE":"12GB RAM · 256GB||Snapdragon 8 Gen 5|50MP triple||6500mAh|90W|Android 16|5G",
+"Vivo X200 Pro":"|6.78-inch LTPO AMOLED|Dimensity 9400|50MP|32MP||||5G",
+"Vivo X300 Pro":"|||||6510mAh|90W||",
+"Vivo X Fold5":"|8.03-inch Foldable|Snapdragon 8 Gen 3|50MP||6000mAh|||5G"
+};
+phones.forEach(p=>{
+  if(T[p.name]) T[p.name].split('|').forEach((v,i)=>{ if(v) p[K[i]]=v; });
+});
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
