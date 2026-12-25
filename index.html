@@ -746,5 +746,28 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const K=['ram','display','processor','camera','front','battery','charging','os','network'];
+const T={
+"Tecno Spark Go 2":"4GB RAM · 64GB|6.67-inch IPS LCD, 120Hz|Unisoc T7250|13MP|8MP|5000mAh|15W|Android 15|4G",
+"Tecno Spark 40C":"4GB RAM · 128GB|6.67-inch IPS LCD, 120Hz|Helio G81|13MP||6000mAh|18W|Android 15|4G",
+"Tecno Spark 40":"|6.67-inch IPS LCD, 120Hz|Helio G81|50MP|8MP|5200mAh|45W|Android 15|4G",
+"Tecno Camon 40":"8GB RAM · 256GB|6.78-inch AMOLED, 120Hz|Helio G100 Ultimate|50MP OIS||5200mAh|45W|Android 15|4G",
+"Tecno Spark 40 Pro Plus":"|6.78-inch AMOLED, 144Hz|Helio G200|50MP||5200mAh|45W|Android 15|4G",
+"Tecno Camon 50":"|6.78-inch AMOLED, 144Hz|Helio G200 Ultimate|50MP OIS + 8MP||6150mAh|45W|Android 16|4G",
+"Tecno Camon 50 Ultra":"12GB RAM · 256GB|6.78-inch AMOLED, 144Hz|Dimensity 7400 Ultimate|50MP + 50MP + 8MP|50MP|6500mAh|45W|Android 16|5G",
+"Redmi 15":"8GB RAM · 128GB|6.9-inch IPS LCD, 144Hz|Snapdragon 685|50MP||7000mAh||Android 15|4G",
+"Redmi Note 14":"8GB RAM · 128GB|6.67-inch AMOLED, 120Hz|Helio G99 Ultra|108MP||5500mAh|33W|Android 14|4G",
+"Redmi Note 15":"8GB RAM · 128GB|6.77-inch AMOLED, 120Hz|Helio G100 Ultra|108MP|20MP|6000mAh|33W||4G",
+"Redmi Note 15 Pro":"8GB RAM · 256GB|AMOLED|Helio G200 Ultra|200MP|32MP|6500mAh|45W||4G"
+};
+phones.forEach(p=>{
+  if(T[p.name]) T[p.name].split('|').forEach((v,i)=>{ if(v) p[K[i]]=v; });
+});
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
