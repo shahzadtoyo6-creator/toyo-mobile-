@@ -811,5 +811,15 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const R={"Vivo Y05":42999,"Vivo V70 FE":134999,"Redmi Note 15 Pro":94999};
+phones.forEach(p=>{ if(R[p.name]) p.price=R[p.name]; });
+const y=phones.find(p=>p.name==="Vivo Y05");
+if(y) y.ram="4GB RAM · 64GB";
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
