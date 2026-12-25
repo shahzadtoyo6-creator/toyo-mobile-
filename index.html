@@ -821,5 +821,68 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const R={
+"Samsung Galaxy S26 Ultra":474999,
+"Samsung Galaxy S26+":384999,
+"Samsung Galaxy S26 FE":249999,
+"Samsung Galaxy S25 Ultra":414999,
+"Samsung Galaxy S25":284999,
+"Samsung Galaxy S25 FE":219999,
+"Samsung Galaxy A56":137999,
+"Samsung Galaxy A36":119999,
+"Samsung Galaxy A26":94999,
+"Samsung Galaxy A17":78999,
+"Samsung Galaxy A07":47999
+};
+const M={"Samsung Galaxy S25 FE":"8GB RAM · 256GB","Samsung Galaxy A17":"6GB RAM · 128GB"};
+phones.forEach(p=>{
+  if(R[p.name]) p.price=R[p.name];
+  if(M[p.name]) p.ram=M[p.name];
+});
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const K=['ram','display','processor','camera','front','battery','charging','os','network'];
+const T={
+"Realme Note 60":"|6.74-inch IPS LCD, 90Hz|Unisoc T612|32MP|5MP|5000mAh||Android 14|4G",
+"Realme C61":"||Unisoc T612|||5000mAh|||4G",
+"Realme C100i":"4GB RAM · 64GB|6.8-inch IPS LCD, 120Hz|Unisoc T7250|||7000mAh|15W|Android 16|4G",
+"Realme Note 70":"|6.7-inch, 90Hz|Unisoc T7250||||||4G",
+"Realme C71":"6GB RAM · 128GB|6.67-inch IPS LCD, 120Hz|Unisoc T7250|50MP|5MP|6300mAh|45W|Android 15|4G",
+"Realme C75x":"|6.7-inch, 120Hz||||5600mAh|45W||",
+"Realme C85":"8GB RAM · 128GB|LCD, 144Hz|Snapdragon 685|50MP||7000mAh|45W||",
+"Realme C85 Pro":"8GB RAM · 128GB|AMOLED, 120Hz|Snapdragon 685|50MP||7000mAh|45W||",
+"Realme 14":"|6.67-inch AMOLED, 120Hz|Snapdragon 6 Gen 4|50MP||6000mAh|45W|Android 15|5G",
+"Realme 14T":"|6.67-inch AMOLED, 120Hz|Dimensity 6300|50MP||6000mAh|45W||5G",
+"Realme 15T":"|6.57-inch AMOLED, 120Hz|Dimensity 6400 Max|50MP||7000mAh|60W|Android 15|5G",
+"Realme 15 Pro":"|144Hz curved|Snapdragon 7 Gen 4|||7000mAh|80W||",
+"Realme 16 Pro":"|6.78-inch|Dimensity 7300 Max|||7000mAh|80W|Android 16|5G",
+"Realme GT 7T":"|6.8-inch AMOLED, 120Hz|Dimensity 8400 Max|50MP + 8MP|32MP|7000mAh|120W|Android 15|5G",
+"Realme GT 7":"|6.78-inch LTPO AMOLED, 120Hz|Dimensity 9400e|50MP triple||||Android 15|"
+};
+phones.forEach(p=>{
+  if(T[p.name]) T[p.name].split('|').forEach((v,i)=>{ if(v) p[K[i]]=v; });
+});
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const R={"Realme C100i":44999,"Realme C71":49999,"Realme 16 Pro":169999};
+const M={"Realme C100i":"4GB RAM · 64GB","Realme 16 Pro":"12GB RAM · 512GB"};
+phones.forEach(p=>{
+  if(R[p.name]) p.price=R[p.name];
+  if(M[p.name]) p.ram=M[p.name];
+});
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
