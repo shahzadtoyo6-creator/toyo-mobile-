@@ -900,5 +900,31 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const R={
+"Infinix Note 60 Pro":140999,
+"Infinix Note 60":114999,
+"Infinix Note 60 Edge 5G":104999,
+"Infinix GT 30 Pro":129999,
+"Infinix Zero 40 5G":89999,
+"Infinix Hot 70 Pro":86999,
+"Infinix Hot 60i":58999,
+"Infinix Smart 20":44999,
+"Infinix Smart 10":33999
+};
+const M={"Infinix Hot 70 Pro":"8GB RAM · 128GB","Infinix Zero 40 5G":"8GB RAM · 256GB"};
+phones.forEach(p=>{
+  if(R[p.name]) p.price=R[p.name];
+  if(M[p.name]) p.ram=M[p.name];
+});
+document.querySelectorAll('.strip .card').forEach(c=>{
+  const p=phones.find(x=>x.name===c.querySelector('img').alt);
+  if(p) c.querySelector('b').textContent='Rs. '+p.price.toLocaleString();
+});
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
