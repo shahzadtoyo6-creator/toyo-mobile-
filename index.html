@@ -884,5 +884,21 @@ renderPhones();
 fillCompare();
 })();
 </script>
+   <script>
+(()=>{
+const R={"Samsung Galaxy S26":333999,"Samsung Galaxy A37":164999,"Samsung Galaxy A17 5G":99999};
+const M={"Samsung Galaxy S26 FE":"8GB RAM · 256GB","Vivo X200 FE":"12GB RAM · 512GB"};
+phones.forEach(p=>{
+  if(R[p.name]) p.price=R[p.name];
+  if(M[p.name]) p.ram=M[p.name];
+});
+document.querySelectorAll('.strip .card').forEach(c=>{
+  const p=phones.find(x=>x.name===c.querySelector('img').alt);
+  if(p) c.querySelector('b').textContent='Rs. '+p.price.toLocaleString();
+});
+renderPhones();
+fillCompare();
+})();
+</script>
 </body>
 </html>
