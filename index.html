@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>TOYO MOBILE Pakistan</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
 <style>
 :root{--line:#dde3f0;--rain:#0a2a7a}
 *{box-sizing:border-box}
@@ -55,6 +54,10 @@ footer{text-align:center;padding:22px 8px;border-top:1px solid var(--line)}
 .art{height:125px}
 }
 </style>
+</head>
+<body>
+<header>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
 <style>
 header{display:flex;align-items:center;gap:12px;padding:10px 14px;text-align:left}
 header img{width:64px;height:64px;max-width:none;border-radius:14px;flex-shrink:0}
@@ -62,69 +65,6 @@ header img{width:64px;height:64px;max-width:none;border-radius:14px;flex-shrink:
 .brand-name span{color:#00a8e8}
 header p{margin:4px 0 0;font-size:10px}
 </style>
-<style>
-:root{--rain:#0a52d6}
-.hero{background:#eef4ff;padding:22px 16px}
-.hero h1{margin:0;font-size:30px;color:#111}
-.hero h1 span{color:var(--rain)}
-.hero p{font-size:13px;color:#4a5270}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;background:#fff;border-top:1px solid var(--line)}
-.bar button{flex:1;border:0;background:none;padding:12px 0;font-size:12px;font-weight:bold;color:var(--rain)}
-body{padding-bottom:55px}
-.card{box-shadow:0 3px 12px #0a2a7a14}
-@media(max-width:700px){
-.layout{grid-template-columns:minmax(0,1fr)}
-.sidebar{position:static;display:flex;gap:6px;overflow-x:auto}
-.sidebar h3{display:none}
-.sidebar .brand-btn{width:auto;flex-shrink:0;margin:0;padding:10px 14px}
-}
-</style>
-<style>
-.strip{padding:0 12px}
-.strip h2{font-size:18px;color:#111}
-.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
-.row .card{flex:0 0 140px;padding:8px;font-size:12px}
-.row .art{height:120px}
-.row b{display:block;color:var(--rain);margin-top:4px}
-.tile{flex:0 0 auto;padding:16px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#0a2a7a;font-weight:900}
-</style>
-<style>
-.hi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
-.hi div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px}
-.hi small{display:block;color:var(--rain);font-weight:bold}
-.cmp{table-layout:fixed;margin-top:14px}
-.cmp td,.cmp th{font-size:11px;padding:8px 4px;border:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
-.cmp td:first-child{width:28%;font-weight:bold}
-.cmp img{width:100%;height:100px;object-fit:contain}
-</style>
-<style>
-footer{background:#0f172a;color:#cbd5e1;border:0;margin-top:20px}
-footer strong{font-size:18px;color:#fff}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
-.links button{background:none;border:1px solid #334155;border-radius:8px;color:#fff;padding:8px 12px}
-#sort{margin-bottom:12px}
-</style>
-<style>
-.card{position:relative}
-.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
-</style>
-<style>
-.wa{display:block;text-align:center;background:#128c4a;color:#fff;padding:11px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
-.about{margin:20px 12px;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7}
-.about h2{margin:0;font-size:18px;color:var(--rain)}
-</style>
-<style>
-.chips{display:flex;gap:8px;overflow-x:auto;padding:12px}
-.chips button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--rain);border-radius:20px;background:#fff;color:var(--rain);font-weight:bold}
-.promo{margin:20px 12px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#06164a,#0a52d6);color:#fff}
-.promo h2{margin:0 0 6px;font-size:18px}
-.promo button{background:#fff;color:#0a52d6;border:0;border-radius:8px;padding:10px 16px;font-weight:bold}
-</style>
-</head>
-<body>
-<header>
-
-
 <img src="toyo-logo.png" alt="TOYO MOBILE">
 <div>
 <div class="brand-name">TOYO <span>MOBILE</span></div>
@@ -163,258 +103,241 @@ footer strong{font-size:18px;color:#fff}
 </section>
 </main>
 </div>
-<footer><strong>TOYO MOBILE</strong><br>Prices are estimates and can vary by shop, variant and city.<br>Confirm specifications and warranty with the seller before purchase.<br><span style="font-size:11px;opacity:.8">Phone images load from local files first, then use strict-name matches from Wikimedia Commons when a suitable licensed image is available. Unmatched phones show a labeled placeholder.</span></footer>
+<footer><strong>TOYO MOBILE</strong><br>Prices are estimates and can vary by shop, variant and city.<br>Confirm specifications and warranty with the seller before purchase.</footer>
 <div class="modal" id="modal" onclick="outsideClose(event)">
 <div class="modal-box">
 <div class="modal-head"><h2 id="dName"></h2><button class="close" onclick="closeDetails()">×</button></div>
 <div class="modal-body"><div id="dArt"></div><div class="price" id="dPrice"></div><table id="dTable"></table><div class="note">Prices and specifications may vary by variant and region.</div></div>
 </div>
 </div>
-<nav class="bar">
-<button onclick="scrollTo({top:0,behavior:'smooth'})">Home</button>
-<button onclick="listTitle.scrollIntoView({behavior:'smooth'})">Mobiles</button>
-<button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare</button>
-<button onclick="search.focus()">Search</button>
-</nav>
 <script>
+/* Har phone ki "img" line us phone ki GSMArena image ka naam hai.
+   Agar wo na chale to images/<naam> try hoga, phir phone icon. */
+const GS = 'https://fdn2.gsmarena.com/vv/bigpic/';
+
 const phones = [
- {"name":"Samsung Galaxy S26 Ultra","brand":"Samsung","price":474999,"ram":"12GB RAM · 256GB","display":"6.9-inch LTPO AMOLED, 120Hz","battery":"5000mAh","camera":"200MP + 50MP + 50MP + 10MP","front":"12MP","processor":"Snapdragon 8 Elite Gen 5","charging":"60W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","colors":"Cobalt Violet, Sky Blue, Black, White","release":"2026","weight":"214g","img":"samsung-galaxy-s26-ultra-new.jpg"},
- {"name":"Samsung Galaxy S26+","brand":"Samsung","price":384999,"ram":"12GB RAM · 256GB","display":"6.7-inch LTPO AMOLED, 120Hz","battery":"4900mAh","camera":"50MP + 12MP + 10MP","front":"12MP","processor":"Exynos 2600","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","colors":"Cobalt Violet, Sky Blue, Black, White","release":"2026","weight":"190g","img":"samsung-galaxy-s26-plus.jpg"},
- {"name":"Samsung Galaxy S26","brand":"Samsung","price":333999,"ram":"12GB RAM · 256GB","display":"6.3-inch AMOLED, 120Hz","battery":"4300mAh","camera":"50MP + 12MP + 10MP","front":"12MP","processor":"Exynos 2600","charging":"25W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","release":"2026","weight":"167g","img":"samsung-galaxy-s26.jpg"},
- {"name":"Samsung Galaxy S26 FE","brand":"Samsung","price":249999,"ram":"8GB RAM · 256GB","display":"6.7-inch LTPO AMOLED, 120Hz","battery":"4900mAh","camera":"50MP + 12MP + 8MP","front":"N/A","processor":"Exynos 2500","charging":"45W","os":"Android 17","network":"5G","sim":"Dual SIM + eSIM","colors":"Black, Blue, Light Green","release":"2026","weight":"193g","img":"samsung-samsung-galaxy-s26-fe.jpg"},
- {"name":"Samsung Galaxy S25 Ultra","brand":"Samsung","price":414999,"ram":"12GB RAM · 256GB","display":"6.9-inch AMOLED, 120Hz","battery":"5000mAh","camera":"200MP + 50MP + 50MP + 10MP","front":"12MP","processor":"Snapdragon 8 Elite","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM + eSIM","release":"2025","weight":"218g","img":"samsung-galaxy-s25-ultra-sm-s938.jpg"},
- {"name":"Samsung Galaxy S25","brand":"Samsung","price":284999,"ram":"12GB RAM · 256GB","display":"6.2-inch AMOLED, 120Hz","battery":"4000mAh","camera":"50MP + 12MP + 10MP","front":"12MP","processor":"Snapdragon 8 Elite","charging":"25W","os":"Android 15","network":"5G","sim":"Dual SIM + eSIM","release":"2025","weight":"162g","img":"samsung-galaxy-s25-sm-s931.jpg"},
- {"name":"Samsung Galaxy S25 FE","brand":"Samsung","price":219999,"ram":"8GB RAM · 256GB","display":"6.7-inch AMOLED, 120Hz","battery":"4900mAh","camera":"50MP + 12MP + 8MP","front":"12MP","processor":"Exynos 2400","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","release":"2025","weight":"190g","img":"samsung-galaxy-s25-fe.jpg"},
- {"name":"Samsung Galaxy A57","brand":"Samsung","price":165495,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED+, 120Hz","battery":"5000mAh","camera":"50MP + 12MP + 5MP","front":"12MP","processor":"Exynos 1680","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","colors":"Navy, Gray, Icyblue, Lilac","release":"2026","weight":"179g","img":"samsung-galaxy-a57.jpg"},
- {"name":"Samsung Galaxy A37","brand":"Samsung","price":164999,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED, 120Hz","battery":"5000mAh","camera":"50MP + 8MP + 5MP","front":"12MP","processor":"Exynos 1480","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","release":"2026","weight":"196g","img":"samsung-galaxy-a37.jpg"},
- {"name":"Samsung Galaxy A27","brand":"Samsung","price":109995,"ram":"8GB RAM · 128GB","display":"6.7-inch Super AMOLED, 120Hz","battery":"5000mAh","camera":"50MP OIS + 5MP + 2MP","front":"12MP","processor":"Snapdragon 6 Gen 3","charging":"25W","os":"Android 16","network":"5G","sim":"Dual SIM","colors":"Black, Blue, Light Green, Light Pink","release":"2026","weight":"200g","img":"samsung-galaxy-a27.jpg"},
- {"name":"Samsung Galaxy A56","brand":"Samsung","price":137999,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED, 120Hz","battery":"5000mAh","camera":"50MP + 12MP + 5MP","front":"12MP","processor":"Exynos 1580","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM + eSIM","release":"2025","weight":"198g","img":"samsung-galaxy-a56-.jpg"},
- {"name":"Samsung Galaxy A36","brand":"Samsung","price":119999,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED, 120Hz","battery":"5000mAh","camera":"50MP + 8MP + 5MP","front":"12MP","processor":"Snapdragon 6 Gen 3","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM + eSIM","release":"2025","weight":"195g","img":"samsung-galaxy-a36.jpg"},
- {"name":"Samsung Galaxy A26","brand":"Samsung","price":94999,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED, 120Hz","battery":"5000mAh","camera":"50MP + 8MP + 2MP","front":"13MP","processor":"Exynos 1380","charging":"25W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"200g","img":"samsung-galaxy-a26.jpg"},
- {"name":"Samsung Galaxy A17 5G","brand":"Samsung","price":99999,"ram":"8GB RAM · 256GB","display":"6.7-inch Super AMOLED, 90Hz","battery":"5000mAh","camera":"50MP + 5MP + 2MP","front":"13MP","processor":"Exynos 1330","charging":"25W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"192g","img":"samsung-galaxy-a17-5g.jpg"},
- {"name":"Samsung Galaxy A17","brand":"Samsung","price":78999,"ram":"6GB RAM · 128GB","display":"6.7-inch Super AMOLED, 90Hz","battery":"5000mAh","camera":"50MP + 5MP + 2MP","front":"13MP","processor":"Helio G99","charging":"25W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"192g","img":"samsung-galaxy-a17.jpg"},
- {"name":"Samsung Galaxy A16","brand":"Samsung","price":54999,"ram":"4GB RAM · 128GB","display":"6.7-inch Super AMOLED, 90Hz","battery":"5000mAh","camera":"50MP + 5MP + 2MP","front":"13MP","processor":"Helio G99","charging":"25W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"200g","img":"samsung-galaxy-a16-lte.jpg"},
- {"name":"Samsung Galaxy A15","brand":"Samsung","price":52999,"ram":"8GB RAM · 256GB","display":"6.5-inch Super AMOLED, 90Hz","battery":"5000mAh","camera":"50MP + 5MP + 2MP","front":"13MP","processor":"Helio G99","charging":"25W","os":"Android 14","network":"4G","sim":"Dual SIM","colors":"Black, Blue, Light Blue","release":"2023","weight":"200g","img":"samsung-galaxy-a15-lte-.jpg"},
- {"name":"Samsung Galaxy A07","brand":"Samsung","price":47999,"ram":"4GB RAM · 64GB","display":"6.7-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP + 2MP","front":"8MP","processor":"Helio G99","charging":"25W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"199g","img":"samsung-galaxy-a07.jpg"},
- {"name":"Samsung Galaxy A06","brand":"Samsung","price":26999,"ram":"4GB RAM · 64GB","display":"6.7-inch LCD, 60Hz","battery":"5000mAh","camera":"50MP + 2MP","front":"8MP","processor":"Helio G85","charging":"25W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"189g","img":"samsung-galaxy-a06-1.jpg"},
- {"name":"Infinix Note 60 Ultra","brand":"Infinix","price":219999,"ram":"12GB RAM · 256GB","display":"AMOLED","battery":"N/A","camera":"50MP OIS","front":"N/A","processor":"Dimensity 8400 Ultimate","charging":"N/A","os":"Android 16","network":"5G","sim":"Dual SIM + eSIM","colors":"Torino Black, Monza Red, Roma Silver, Amalfi Blue","release":"2026","weight":"N/A","img":"infinix-note60-ultra--.jpg"},
- {"name":"Infinix Note 50 Pro+ 5G","brand":"Infinix","price":119999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5200mAh","camera":"50MP OIS + 50MP Periscope","front":"32MP","processor":"Dimensity 8350 Ultimate","charging":"100W","os":"Android 15","network":"5G","sim":"Dual SIM","colors":"Titanium Grey, Enchanted Purple, Racing Edition","release":"2025","weight":"209g","img":"infinix-note50-pro-plus-5g.jpg"},
- {"name":"Infinix GT 10 Pro","brand":"Infinix","price":59999,"ram":"8GB RAM · 256GB","display":"6.67-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Dimensity 8050","charging":"45W","os":"Android 13","network":"5G","sim":"Dual SIM","release":"2023","weight":"187g","img":"infinix-gt-10-pro.jpg"},
- {"name":"Infinix Note 60 Pro","brand":"Infinix","price":140999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"6500mAh","camera":"50MP OIS + 8MP","front":"13MP","processor":"Snapdragon 7s Gen 4","charging":"90W","os":"Android 16","network":"5G","sim":"Dual SIM","colors":"Ocean Blue, Solar Orange, Titanium Mist, Torino Black","release":"2026","weight":"201g","img":"infinix-note60-pro.jpg"},
- {"name":"Infinix Note 60","brand":"Infinix","price":114999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED","battery":"N/A","camera":"50MP + 8MP","front":"13MP","processor":"Dimensity 7400 Ultimate","charging":"N/A","os":"Android 16","network":"5G","sim":"Dual SIM","release":"2026","weight":"N/A","img":"infinix-note60-1.jpg"},
- {"name":"Infinix Note 60 Edge 5G","brand":"Infinix","price":104999,"ram":"8GB RAM · 256GB","display":"6.78-inch Curved AMOLED, 120Hz","battery":"6500mAh","camera":"50MP","front":"13MP","processor":"Dimensity 7100","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM","release":"2026","weight":"190g","img":"infinix-note-edge.jpg"},
- {"name":"Infinix GT 50 Pro","brand":"Infinix","price":152499,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"6500mAh","camera":"50MP OIS + 8MP","front":"13MP","processor":"Dimensity 8400 Ultimate","charging":"45W (30W wireless)","os":"Android 16","network":"5G","sim":"Dual SIM","release":"2026","weight":"N/A","img":"infinix-gt50-pro.jpg"},
- {"name":"Infinix Hot 70","brand":"Infinix","price":54999,"ram":"8GB RAM · 128GB","display":"6.78-inch IPS LCD, 120Hz","battery":"6000mAh","camera":"50MP","front":"8MP","processor":"Helio G100 Ultimate","charging":"45W","os":"Android 16","network":"4G","sim":"Dual SIM","colors":"Thermo Orange, Blue","release":"2026","weight":"195g","img":"infinix-hot70-4g.jpg"},
- {"name":"Infinix Hot 70 Pro","brand":"Infinix","price":86999,"ram":"8GB RAM · 128GB","display":"6.76-inch, 120Hz","battery":"6000mAh","camera":"50MP","front":"8MP","processor":"Dimensity 7100","charging":"45W","os":"Android 16","network":"5G","sim":"Dual SIM","release":"2026","weight":"N/A","img":"infinix-hot-70-pro.jpg"},
- {"name":"Infinix Smart 20","brand":"Infinix","price":44999,"ram":"4GB RAM · 128GB","display":"6.78-inch IPS LCD, 120Hz","battery":"5200mAh","camera":"8MP","front":"8MP","processor":"Helio G81 Ultimate","charging":"15W","os":"Android 16","network":"4G","sim":"Dual SIM","release":"2026","weight":"188g","img":"infinix-smart20.jpg"},
- {"name":"Infinix Smart 10","brand":"Infinix","price":33999,"ram":"4GB RAM · 128GB","display":"6.67-inch LCD, 120Hz","battery":"5000mAh","camera":"13MP","front":"5MP","processor":"Unisoc T7250","charging":"15W","os":"Android 15 Go","network":"4G","sim":"Dual SIM","release":"2025","weight":"N/A","img":"infinix-smart-10.jpg"},
- {"name":"Infinix GT 30","brand":"Infinix","price":79999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5500mAh","camera":"64MP","front":"13MP","processor":"Dimensity 7400","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"N/A","img":"infinix-gt-30.jpg"},
- {"name":"Infinix Note 50s 5G+","brand":"Infinix","price":59999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5500mAh","camera":"64MP + 2MP","front":"13MP","processor":"Dimensity 7300 Ultimate","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM","colors":"Marine Blue, Titanium Grey, Ruby Red","release":"2025","weight":"180g","img":"infinix-note-50s.jpg"},
- {"name":"Infinix Smart 9","brand":"Infinix","price":26999,"ram":"4GB RAM · 128GB","display":"6.7-inch LCD, 90Hz","battery":"5000mAh","camera":"13MP","front":"8MP","processor":"Helio G50","charging":"15W","os":"Android 14 Go","network":"4G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-smart-9.jpg"},
- {"name":"Infinix Smart 9 HD","brand":"Infinix","price":21999,"ram":"3GB RAM · 64GB","display":"6.7-inch LCD, 60Hz","battery":"5000mAh","camera":"13MP","front":"8MP","processor":"Helio G50","charging":"10W","os":"Android 14 Go","network":"4G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-smart-9-hd.jpg"},
- {"name":"Infinix Smart 8 Plus","brand":"Infinix","price":27999,"ram":"4GB RAM · 128GB","display":"6.6-inch LCD, 90Hz","battery":"5000mAh","camera":"13MP","front":"8MP","processor":"Helio G36","charging":"10W","os":"Android 13 Go","network":"4G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-smart-8-plus.jpg"},
- {"name":"Infinix Note 40 5G","brand":"Infinix","price":62999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Dimensity 7020","charging":"33W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-note-40-5g.jpg"},
- {"name":"Infinix Hot 50 Pro+","brand":"Infinix","price":54999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G100","charging":"45W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-hot-50-pro-plus.jpg"},
- {"name":"Infinix GT 20 Pro","brand":"Infinix","price":99999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Dimensity 8200 Ultimate","charging":"45W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-gt-20-pro.jpg"},
- {"name":"Infinix Zero 40 5G","brand":"Infinix","price":89999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5000mAh","camera":"50MP","front":"50MP","processor":"Dimensity 8200 Ultimate","charging":"45W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-zero-40-5g.jpg"},
- {"name":"Infinix Zero Flip","brand":"Infinix","price":169999,"ram":"8GB RAM · 512GB","display":"6.9-inch Foldable AMOLED, 120Hz","battery":"4720mAh","camera":"50MP","front":"50MP","processor":"Dimensity 8020","charging":"70W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"N/A","img":"infinix-zero-flip.jpg"},
- {"name":"Infinix Note 30 5G","brand":"Infinix","price":49999,"ram":"8GB RAM · 256GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"108MP","front":"16MP","processor":"Dimensity 6080","charging":"45W","os":"Android 13","network":"5G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-note-30-5g.jpg"},
- {"name":"Infinix Note 30 Pro","brand":"Infinix","price":57999,"ram":"8GB RAM · 256GB","display":"6.67-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G99","charging":"45W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-note-30-pro.jpg"},
- {"name":"Infinix Note 30 VIP","brand":"Infinix","price":69999,"ram":"12GB RAM · 256GB","display":"6.67-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Dimensity 8050","charging":"68W","os":"Android 13","network":"5G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-x6710-note-30-vip.jpg"},
- {"name":"Infinix Zero 30 4G","brand":"Infinix","price":74999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5000mAh","camera":"108MP","front":"50MP","processor":"Helio G99","charging":"68W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-zero-30-4g.jpg"},
- {"name":"Infinix Hot 30 5G","brand":"Infinix","price":39999,"ram":"8GB RAM · 128GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Dimensity 6020","charging":"18W","os":"Android 13","network":"5G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-hot-30-5g.jpg"},
- {"name":"Infinix Hot 30i","brand":"Infinix","price":26999,"ram":"4GB RAM · 128GB","display":"6.56-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Helio G37","charging":"10W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-hot-30i.jpg"},
- {"name":"Infinix Hot 30 Play","brand":"Infinix","price":25999,"ram":"4GB RAM · 128GB","display":"6.82-inch LCD, 90Hz","battery":"6000mAh","camera":"13MP","front":"8MP","processor":"Helio G37","charging":"18W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-hot-30-play-nfc.jpg"},
- {"name":"Infinix Note 12 Pro","brand":"Infinix","price":47999,"ram":"8GB RAM · 256GB","display":"6.7-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"16MP","processor":"Helio G99","charging":"33W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2023","weight":"N/A","img":"infinix-note-12-pro.jpg"},
- {"name":"Infinix Zero 20","brand":"Infinix","price":54999,"ram":"8GB RAM · 256GB","display":"6.7-inch AMOLED, 60Hz","battery":"4500mAh","camera":"108MP","front":"60MP","processor":"Helio G99","charging":"33W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-zero-20.jpg"},
- {"name":"Infinix Note 12","brand":"Infinix","price":39999,"ram":"8GB RAM · 128GB","display":"6.7-inch AMOLED, 60Hz","battery":"5000mAh","camera":"50MP","front":"16MP","processor":"Helio G88","charging":"33W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-note-12.jpg"},
- {"name":"Infinix Note 11","brand":"Infinix","price":34999,"ram":"6GB RAM · 128GB","display":"6.7-inch AMOLED, 60Hz","battery":"5000mAh","camera":"50MP","front":"16MP","processor":"Helio G88","charging":"33W","os":"Android 11","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-note-11.jpg"},
- {"name":"Infinix Hot 20","brand":"Infinix","price":27999,"ram":"4GB RAM · 128GB","display":"6.82-inch LCD, 90Hz","battery":"5000mAh","camera":"13MP","front":"8MP","processor":"Helio G37","charging":"18W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-hot-20.jpg"},
- {"name":"Infinix Hot 20i","brand":"Infinix","price":22999,"ram":"4GB RAM · 64GB","display":"6.6-inch LCD, 90Hz","battery":"5000mAh","camera":"13MP","front":"5MP","processor":"Helio G25","charging":"10W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-hot-20i.jpg"},
- {"name":"Infinix Hot 12","brand":"Infinix","price":26999,"ram":"4GB RAM · 128GB","display":"6.82-inch LCD, 90Hz","battery":"6000mAh","camera":"50MP","front":"8MP","processor":"Helio G85","charging":"18W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-hot-12.jpg"},
- {"name":"Infinix Hot 12i","brand":"Infinix","price":21999,"ram":"4GB RAM · 64GB","display":"6.6-inch LCD, 60Hz","battery":"5000mAh","camera":"13MP","front":"8MP","processor":"Helio G85","charging":"10W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-hot-12i.jpg"},
- {"name":"Infinix Smart 6","brand":"Infinix","price":15999,"ram":"2GB RAM · 32GB","display":"6.6-inch LCD, 60Hz","battery":"5000mAh","camera":"8MP","front":"5MP","processor":"Helio A22","charging":"10W","os":"Android 11 Go","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-smart-6.jpg"},
- {"name":"Infinix Smart 6 Plus","brand":"Infinix","price":17999,"ram":"2GB RAM · 64GB","display":"6.82-inch LCD, 60Hz","battery":"5000mAh","camera":"8MP","front":"5MP","processor":"Helio A22","charging":"10W","os":"Android 11 Go","network":"4G","sim":"Dual SIM","release":"2022","weight":"N/A","img":"infinix-smart-6-plus.jpg"},
- {"name":"Infinix Note 10","brand":"Infinix","price":29999,"ram":"6GB RAM · 128GB","display":"6.95-inch AMOLED, 60Hz","battery":"5000mAh","camera":"48MP","front":"16MP","processor":"Helio G85","charging":"33W","os":"Android 11","network":"4G","sim":"Dual SIM","release":"2021","weight":"N/A","img":"infinix-note-10.jpg"},
- {"name":"Infinix Hot 11","brand":"Infinix","price":22999,"ram":"4GB RAM · 64GB","display":"6.82-inch LCD, 90Hz","battery":"6000mAh","camera":"13MP","front":"8MP","processor":"Helio G37","charging":"18W","os":"Android 11","network":"4G","sim":"Dual SIM","release":"2021","weight":"N/A","img":"infinix-hot-11.jpg"},
- {"name":"Infinix Hot 11s","brand":"Infinix","price":24999,"ram":"4GB RAM · 64GB","display":"6.78-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Helio G88","charging":"18W","os":"Android 11","network":"4G","sim":"Dual SIM","release":"2021","weight":"N/A","img":"infinix-hot-11s.jpg"},
- {"name":"Infinix Hot 10","brand":"Infinix","price":19999,"ram":"4GB RAM · 64GB","display":"6.78-inch LCD, 90Hz","battery":"5200mAh","camera":"48MP","front":"8MP","processor":"Helio G70","charging":"18W","os":"Android 10","network":"4G","sim":"Dual SIM","release":"2020","weight":"N/A","img":"infinix-hot-10.jpg"},
- {"name":"Infinix Hot 10S","brand":"Infinix","price":21999,"ram":"4GB RAM · 64GB","display":"6.82-inch LCD, 90Hz","battery":"6000mAh","camera":"48MP","front":"8MP","processor":"Helio G85","charging":"18W","os":"Android 11","network":"4G","sim":"Dual SIM","release":"2021","weight":"N/A","img":"infinix-hot-10s.jpg"},
- {"name":"Infinix Zero 5G","brand":"Infinix","price":39999,"ram":"8GB RAM · 128GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"64MP","front":"16MP","processor":"Dimensity 900","charging":"33W","os":"Android 12","network":"5G","sim":"Dual SIM","release":"2021","weight":"N/A","img":"infinix-zero-5g.jpg"},
- {"name":"Infinix Smart 5","brand":"Infinix","price":13999,"ram":"2GB RAM · 32GB","display":"6.82-inch LCD, 60Hz","battery":"6000mAh","camera":"13MP","front":"8MP","processor":"Helio A25","charging":"10W","os":"Android 10","network":"4G","sim":"Dual SIM","release":"2020","weight":"N/A","img":"infinix-smart-5.jpg"},
- {"name":"Infinix Note 40 Pro","brand":"Infinix","price":64999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G99","charging":"45W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"195g","img":"infinix-note-40-pro-4g-.jpg"},
- {"name":"Infinix Note 40 Pro+ 5G","brand":"Infinix","price":84999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"4600mAh","camera":"108MP","front":"32MP","processor":"Dimensity 7020","charging":"100W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"196g","img":"infinix-note-40-pro-plus-5g-.jpg"},
- {"name":"Infinix Note 40X 5G","brand":"Infinix","price":47999,"ram":"8GB RAM · 256GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"108MP","front":"8MP","processor":"Dimensity 6300","charging":"18W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"195g","img":"infinix-note40x-5g.jpg"},
- {"name":"Infinix Note 30","brand":"Infinix","price":42999,"ram":"8GB RAM · 128GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"108MP","front":"16MP","processor":"Helio G99","charging":"45W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"205g","img":"infinix-note30-4g.jpg"},
- {"name":"Infinix Hot 40","brand":"Infinix","price":34999,"ram":"8GB RAM · 256GB","display":"6.78-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Helio G88","charging":"18W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"200g","img":"infinix-hot-40.jpg"},
- {"name":"Infinix Hot 40i","brand":"Infinix","price":29999,"ram":"8GB RAM · 128GB","display":"6.56-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Unisoc T606","charging":"18W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"185g","img":"infinix-hot-40i.jpg"},
- {"name":"Infinix Hot 30","brand":"Infinix","price":31999,"ram":"8GB RAM · 128GB","display":"6.78-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Helio G88","charging":"18W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"200g","img":"infinix-hot-30.jpg"},
- {"name":"Infinix Smart 8","brand":"Infinix","price":24999,"ram":"4GB RAM · 128GB","display":"6.6-inch LCD, 90Hz","battery":"5000mAh","camera":"13MP","front":"5MP","processor":"Helio G36","charging":"10W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"189g","img":"infinix-smart8.jpg"},
- {"name":"Infinix Smart 7","brand":"Infinix","price":19999,"ram":"3GB RAM · 64GB","display":"6.6-inch LCD, 60Hz","battery":"6000mAh","camera":"13MP","front":"5MP","processor":"Unisoc SC9863A","charging":"10W","os":"Android 12","network":"4G","sim":"Dual SIM","release":"2022","weight":"200g","img":"infinix-smart-7.jpg"},
- {"name":"Infinix Zero 30 5G","brand":"Infinix","price":89999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5000mAh","camera":"108MP","front":"50MP","processor":"Dimensity 8020","charging":"68W","os":"Android 13","network":"5G","sim":"Dual SIM","release":"2023","weight":"195g","img":"infinix-zero30-5g.jpg"},
- {"name":"Infinix Hot 60 Pro","brand":"Infinix","price":64499,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5160mAh","camera":"50MP","front":"13MP","processor":"Helio G200","charging":"45W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"185g","img":"infinix-hot-60-pro.jpg"},
- {"name":"Infinix Hot 60 Pro+","brand":"Infinix","price":72999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5160mAh","camera":"50MP","front":"13MP","processor":"Helio G200","charging":"45W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"180g","img":"infinix-hot-60-pro-plus.jpg"},
- {"name":"Infinix Hot 60i","brand":"Infinix","price":58999,"ram":"6GB RAM · 128GB","display":"6.75-inch LCD, 120Hz","battery":"5160mAh","camera":"50MP","front":"8MP","processor":"Helio G81 Ultimate","charging":"18W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"190g","img":"infinix-hot-60i.jpg"},
- {"name":"Infinix Hot 60 5G+","brand":"Infinix","price":49999,"ram":"8GB RAM · 128GB","display":"6.7-inch LCD, 120Hz","battery":"6000mAh","camera":"50MP","front":"8MP","processor":"Dimensity 6400","charging":"18W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"195g","img":"infinix-hot60-5g.jpg"},
- {"name":"Infinix Note 40","brand":"Infinix","price":54999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G99","charging":"45W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"195g","img":"infinix-note-40-4g-.jpg"},
- {"name":"Infinix Note 50 Pro","brand":"Infinix","price":82999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5200mAh","camera":"50MP","front":"32MP","processor":"Helio G100 Ultimate","charging":"90W","os":"Android 15","network":"4G","sim":"Dual SIM","release":"2025","weight":"198g","img":"infinix-note50-pro.jpg"},
- {"name":"Infinix Note 50x 5G","brand":"Infinix","price":49999,"ram":"8GB RAM · 128GB","display":"6.67-inch LCD, 120Hz","battery":"5500mAh","camera":"50MP","front":"8MP","processor":"Dimensity 6300","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"190g","img":"infinix-note-50x.jpg"},
- {"name":"Infinix Hot 50 Pro","brand":"Infinix","price":49999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G100","charging":"33W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"190g","img":"infinix-hot-50-pro-4g.jpg"},
- {"name":"Infinix Hot 50 5G","brand":"Infinix","price":44999,"ram":"8GB RAM · 128GB","display":"6.7-inch LCD, 120Hz","battery":"5000mAh","camera":"48MP","front":"8MP","processor":"Dimensity 6300","charging":"18W","os":"Android 14","network":"5G","sim":"Dual SIM","release":"2024","weight":"188g","img":"infinix-hot-50-5g-x6720-.jpg"},
- {"name":"Infinix Hot 50i","brand":"Infinix","price":32999,"ram":"6GB RAM · 128GB","display":"6.7-inch LCD, 120Hz","battery":"5000mAh","camera":"48MP","front":"8MP","processor":"Helio G81 Ultimate","charging":"18W","os":"Android 14","network":"4G","sim":"Dual SIM","release":"2024","weight":"190g","img":"infinix-hot-50i.jpg"},
- {"name":"Infinix Hot 40 Pro","brand":"Infinix","price":42999,"ram":"8GB RAM · 256GB","display":"6.78-inch LCD, 120Hz","battery":"5000mAh","camera":"108MP","front":"32MP","processor":"Helio G99","charging":"33W","os":"Android 13","network":"4G","sim":"Dual SIM","release":"2023","weight":"199g","img":"infinix-hot-40-pro.jpg"},
- {"name":"Infinix GT 30 Pro","brand":"Infinix","price":129999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5500mAh","camera":"108MP","front":"13MP","processor":"Dimensity 8350 Ultimate","charging":"45W","os":"Android 15","network":"5G","sim":"Dual SIM","release":"2025","weight":"200g","img":"infinix-gt30-pro.jpg"},
- {"name":"Infinix Note 50","brand":"Infinix","price":74999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","battery":"5000mAh","camera":"50MP","front":"32MP","processor":"Helio G99","charging":"45W","os":"Android 15","network":"4G","sim":"Dual SIM","colors":"Black, Blue, Green","release":"2025","weight":"195g","img":"infinix-note50.jpg"},
- {"name":"Infinix Hot 50","brand":"Infinix","price":39999,"ram":"8GB RAM · 128GB","display":"6.78-inch FHD+ LCD, 120Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Helio G99","charging":"18W","os":"Android 14","network":"4G","sim":"Dual SIM","colors":"Black, Green, Blue","release":"2024","weight":"199g","img":"infinix-hot-50-4g.jpg"},
- {"name":"Vivo Y28","brand":"Vivo","price":45999,"ram":"8GB RAM · 128GB","display":"6.68-inch LCD, 90Hz","battery":"6000mAh","camera":"50MP","front":"8MP","processor":"Helio G85","charging":"44W","os":"Android 14","network":"4G","sim":"Dual SIM","colors":"Black, Green","release":"2024","weight":"199g","img":"vivo-y28-4g.jpg"},
- {"name":"Tecno Spark 20","brand":"Tecno","price":34999,"ram":"8GB RAM · 256GB","display":"6.56-inch LCD, 90Hz","battery":"5000mAh","camera":"50MP","front":"32MP","processor":"Helio G85","charging":"18W","os":"Android 13","network":"4G","sim":"Dual SIM","colors":"Black, Green, Blue","release":"2024","weight":"188g","img":"tecno-spark-20.jpg"},
- {"name":"Redmi Note 13","brand":"Redmi","price":59999,"ram":"8GB RAM · 256GB","display":"6.67-inch AMOLED, 120Hz","battery":"5000mAh","camera":"108MP","front":"16MP","processor":"Snapdragon 685","charging":"33W","os":"Android 13","network":"4G","sim":"Dual SIM","colors":"Black, Blue, Gold","release":"2024","weight":"188g","img":"xiaomi-redmi-note-13.jpg"},
- {"name":"Realme C67","brand":"Realme","price":49999,"ram":"8GB RAM · 128GB","display":"6.72-inch LCD, 90Hz","battery":"5000mAh","camera":"108MP","front":"8MP","processor":"Snapdragon 685","charging":"33W","os":"Android 13","network":"4G","sim":"Dual SIM","colors":"Green, Black","release":"2023","weight":"190g","img":"realme-c67-lte.jpg"},
- {"name":"OPPO A78","brand":"OPPO","price":62999,"ram":"8GB RAM · 256GB","display":"6.43-inch AMOLED, 90Hz","battery":"5000mAh","camera":"50MP","front":"8MP","processor":"Snapdragon 680","charging":"33W","os":"Android 13","network":"4G","sim":"Dual SIM","colors":"Black, Blue","release":"2023","weight":"180g","img":"oppo-a78-4g.jpg"},
- {"name":"OPPO A5i","brand":"OPPO","price":30999,"ram":"4GB RAM · 64GB","display":"6.67-inch LCD, 90Hz","img":"oppo-a5i.jpg","processor":"Snapdragon 6s 4G Gen1","camera":"8MP","front":"5MP","battery":"5100mAh","charging":"45W","network":"4G"},
- {"name":"OPPO A5x","brand":"OPPO","price":31999,"ram":"4GB RAM · 64GB","display":"6.67-inch LCD, 90Hz","img":"oppo-a5x.jpg","processor":"Snapdragon 6s 4G Gen1","charging":"45W","os":"Android 15","network":"4G","camera":"32MP","battery":"6000mAh"},
- {"name":"OPPO A6x","brand":"OPPO","price":33999,"ram":"4GB RAM · 64GB","display":"6.75-inch LCD, 120Hz","img":"oppo-a6x.jpg","network":"4G","processor":"Snapdragon 685","camera":"13MP","front":"5MP","battery":"6500mAh"},
- {"name":"OPPO A5","brand":"OPPO","price":42999,"ram":"6GB RAM · 128GB","display":"6.67-inch LCD, 90Hz","img":"oppo-a5.jpg","processor":"Snapdragon 6s 4G Gen1","charging":"45W","os":"Android 15","network":"4G","camera":"50MP","battery":"6000mAh"},
- {"name":"OPPO A6c","brand":"OPPO","price":46999,"ram":"4GB RAM · 64GB","display":"6.75-inch LCD, 120Hz","img":"oppo-a6c.jpg","network":"4G","processor":"Unisoc T7250","camera":"13MP","battery":"7000mAh","charging":"15W","os":"Android 15"},
- {"name":"OPPO A5 Pro","brand":"OPPO","price":54999,"ram":"8GB RAM · 128GB","display":"","img":"oppo-a5-pro.jpg","processor":"Snapdragon 6s 4G Gen1","charging":"45W","os":"Android 15","network":"4G","camera":"50MP","battery":"5800mAh"},
- {"name":"OPPO A6k","brand":"OPPO","price":56999,"ram":"4GB RAM · 128GB","display":"6.75-inch, 120Hz","img":"oppo-a6k.jpg","network":"4G","front":"5MP","battery":"6500mAh"},
- {"name":"OPPO A6","brand":"OPPO","price":74999,"ram":"8GB RAM · 128GB","display":"6.75-inch LCD, 120Hz","img":"oppo-a6.jpg","network":"4G","processor":"Snapdragon 685","camera":"50MP","front":"8MP","battery":"7000mAh","charging":"45W","os":"Android 15"},
- {"name":"OPPO A6 Pro","brand":"OPPO","price":74999,"ram":"8GB RAM · 256GB","display":"6.57-inch AMOLED, 120Hz","img":"oppo-a6-pro.jpg","camera":"50MP","battery":"7000mAh","charging":"80W","processor":"Helio G100","network":"4G"},
- {"name":"OPPO Reno 13F","brand":"OPPO","price":79999,"ram":"8GB RAM · 256GB","display":"6.67-inch AMOLED","img":"oppo-reno-13f.jpg","processor":"Helio G100","camera":"50MP","battery":"5800mAh","charging":"45W","network":"4G"},
- {"name":"OPPO A6s","brand":"OPPO","price":99999,"ram":"","display":"6.75-inch LCD, 120Hz","img":"oppo-a6s.jpg","network":"4G","processor":"Snapdragon 685","camera":"50MP","battery":"7000mAh","charging":"80W"},
- {"name":"OPPO Reno 14F","brand":"OPPO","price":99999,"ram":"8GB RAM · 256GB","display":"6.57-inch","img":"oppo-reno-14f.jpg","processor":"Snapdragon 6 Gen 1","network":"5G"},
- {"name":"OPPO A6s Pro","brand":"OPPO","price":119999,"ram":"","display":"6.57-inch, 120Hz","img":"oppo-a6s-pro.jpg","camera":"50MP","battery":"7000mAh","charging":"80W","processor":"Helio G100 Max"},
- {"name":"OPPO Reno 15F","brand":"OPPO","price":134999,"ram":"8GB RAM · 256GB","display":"6.57-inch AMOLED, 120Hz","img":"oppo-reno-15f.jpg","os":"Android 16","charging":"80W","network":"5G","front":"50MP","release":"2026","processor":"Snapdragon 6 Gen 1","camera":"50MP","battery":"7000mAh"},
- {"name":"OPPO Reno 13","brand":"OPPO","price":149999,"ram":"8GB RAM · 256GB","display":"6.59-inch AMOLED","img":"oppo-reno-13.jpg","processor":"Dimensity 8350","camera":"50MP","front":"50MP","battery":"5600mAh","charging":"80W","network":"5G"},
- {"name":"OPPO Reno 16F","brand":"OPPO","price":179999,"ram":"8GB RAM · 256GB","display":"6.57-inch AMOLED, 120Hz","img":"oppo-reno-16f.jpg","processor":"Dimensity 7300-Energy","camera":"50MP triple","front":"50MP","battery":"7000mAh","charging":"80W","os":"Android 16","network":"5G"},
- {"name":"OPPO Reno 15","brand":"OPPO","price":189999,"ram":"12GB RAM · 512GB","display":"6.59-inch AMOLED, 120Hz","img":"oppo-reno-15.jpg","os":"Android 16","charging":"80W","network":"5G","front":"50MP","release":"2026","processor":"Snapdragon 7 Gen 4","camera":"50MP triple","battery":"6500mAh"},
- {"name":"OPPO Reno 16","brand":"OPPO","price":219999,"ram":"12GB RAM · 256GB","display":"6.32-inch AMOLED, 120Hz","img":"oppo-reno-16.jpg","processor":"Snapdragon 7 Gen 4","camera":"50MP triple","front":"50MP","battery":"6700mAh","charging":"80W","os":"Android 16","network":"5G"},
- {"name":"OPPO Reno 15 Pro","brand":"OPPO","price":249999,"ram":"12GB RAM · 512GB","display":"6.32-inch AMOLED, 120Hz","img":"oppo-reno-15-pro.jpg","os":"Android 16","charging":"80W","network":"5G","front":"50MP","release":"2026","processor":"Dimensity 8450","camera":"200MP triple","battery":"6200mAh"},
- {"name":"Vivo Y04","brand":"Vivo","price":30999,"ram":"4GB RAM · 64GB","display":"6.74-inch IPS LCD","img":"vivo-y04.jpg","processor":"Unisoc T7225","camera":"13MP","battery":"5500mAh","charging":"15W","os":"Android 14","network":"4G"},
- {"name":"Vivo Y19s","brand":"Vivo","price":36999,"ram":"4GB RAM · 128GB","display":"6.68-inch LCD, 90Hz","img":"vivo-y19s.jpg","processor":"Unisoc T612","camera":"50MP","battery":"5500mAh","charging":"15W","os":"Android 14","network":"4G"},
- {"name":"Vivo Y05","brand":"Vivo","price":42999,"ram":"4GB RAM · 64GB","display":"6.74-inch IPS LCD, 120Hz","img":"vivo-y05.jpg","processor":"Unisoc T7225","camera":"8MP","front":"5MP","battery":"6500mAh","charging":"15W","os":"Android 16","network":"4G"},
- {"name":"Vivo Y31d","brand":"Vivo","price":69999,"ram":"6GB RAM · 128GB","display":"LCD","img":"vivo-y31d.jpg","processor":"Snapdragon 6s Gen 2 4G","battery":"7200mAh","charging":"44W","os":"Android 16","network":"4G"},
- {"name":"Vivo V50 Lite","brand":"Vivo","price":73999,"ram":"","display":"6.77-inch AMOLED","img":"vivo-v50-lite.jpg","processor":"Snapdragon 685","camera":"50MP","front":"32MP","battery":"6500mAh","network":"4G"},
- {"name":"Vivo V60 Lite","brand":"Vivo","price":76999,"ram":"8GB RAM · 256GB","display":"6.77-inch AMOLED, 120Hz","img":"vivo-v60-lite.jpg","processor":"Snapdragon 685","camera":"50MP + 8MP","front":"32MP","battery":"6500mAh","charging":"90W","network":"4G"},
- {"name":"Vivo V40e","brand":"Vivo","price":99999,"ram":"8GB RAM · 256GB","display":"6.77-inch","img":"vivo-v40e.jpg","processor":"Dimensity 7300","camera":"50MP + 8MP","front":"50MP","battery":"5500mAh","charging":"80W","network":"5G"},
- {"name":"Vivo Y500","brand":"Vivo","price":99999,"ram":"6GB RAM · 128GB","display":"6.83-inch AMOLED, 120Hz","img":"vivo-y500.jpg","processor":"Unisoc T7300","camera":"50MP","battery":"8100mAh","charging":"44W","network":"4G"},
- {"name":"Vivo V70 FE","brand":"Vivo","price":134999,"ram":"8GB RAM · 256GB","display":"6.83-inch","img":"vivo-v70-fe.jpg","processor":"Dimensity 7360-Turbo","camera":"200MP OIS","battery":"7000mAh","charging":"90W","os":"Android 16"},
- {"name":"Vivo V50","brand":"Vivo","price":139999,"ram":"","display":"6.77-inch AMOLED","img":"vivo-v50.jpg","camera":"50MP","front":"50MP","battery":"6000mAh","charging":"90W","network":"5G"},
- {"name":"Vivo V40","brand":"Vivo","price":139999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED","img":"vivo-v40.jpg","processor":"Snapdragon 7 Gen 3","camera":"50MP + 50MP","front":"50MP","battery":"5500mAh","charging":"80W","network":"5G"},
- {"name":"Vivo V80 Lite","brand":"Vivo","price":145999,"ram":"","display":"6.83-inch","img":"vivo-v80-lite.jpg","processor":"Dimensity 7360-Turbo","camera":"50MP + 2MP","front":"32MP","battery":"7050mAh","charging":"44W","network":"5G"},
- {"name":"Vivo V60","brand":"Vivo","price":149999,"ram":"","display":"6.77-inch AMOLED","img":"vivo-v60.jpg","processor":"Snapdragon 7 Gen 4","camera":"50MP","front":"50MP","battery":"6500mAh","charging":"90W","os":"Android 15","network":"5G"},
- {"name":"Vivo X200 FE","brand":"Vivo","price":219999,"ram":"12GB RAM · 512GB","display":"AMOLED","img":"vivo-x200-fe.jpg","processor":"Dimensity 9300+","camera":"50MP","battery":"6500mAh","charging":"90W","network":"5G"},
- {"name":"Vivo X300 FE","brand":"Vivo","price":269999,"ram":"12GB RAM · 256GB","display":"","img":"vivo-x300-fe.jpg","processor":"Snapdragon 8 Gen 5","camera":"50MP triple","battery":"6500mAh","charging":"90W","os":"Android 16","network":"5G"},
- {"name":"Vivo X200 Pro","brand":"Vivo","price":329999,"ram":"","display":"6.78-inch LTPO AMOLED","img":"vivo-x200-pro.jpg","processor":"Dimensity 9400","camera":"50MP","front":"32MP","network":"5G"},
- {"name":"Vivo X300 Pro","brand":"Vivo","price":349999,"ram":"","display":"","img":"vivo-x300-pro.jpg","battery":"6510mAh","charging":"90W"},
- {"name":"Vivo X Fold5","brand":"Vivo","price":569999,"ram":"","display":"8.03-inch Foldable","img":"vivo-x-fold5.jpg","processor":"Snapdragon 8 Gen 3","camera":"50MP","battery":"6000mAh","network":"5G"},
- {"name":"Tecno Spark Go 2","brand":"Tecno","price":26999,"ram":"4GB RAM · 64GB","display":"6.67-inch IPS LCD, 120Hz","img":"tecno-spark-go-2.jpg","processor":"Unisoc T7250","camera":"13MP","front":"8MP","battery":"5000mAh","charging":"15W","os":"Android 15","network":"4G"},
- {"name":"Tecno Spark 40C","brand":"Tecno","price":29999,"ram":"4GB RAM · 128GB","display":"6.67-inch IPS LCD, 120Hz","img":"tecno-spark-40c.jpg","processor":"Helio G81","camera":"13MP","battery":"6000mAh","charging":"18W","os":"Android 15","network":"4G"},
- {"name":"Tecno Spark 40","brand":"Tecno","price":43999,"ram":"","display":"6.67-inch IPS LCD, 120Hz","img":"tecno-spark-40.jpg","processor":"Helio G81","camera":"50MP","front":"8MP","battery":"5200mAh","charging":"45W","os":"Android 15","network":"4G"},
- {"name":"Tecno Camon 40","brand":"Tecno","price":57999,"ram":"8GB RAM · 256GB","display":"6.78-inch AMOLED, 120Hz","img":"tecno-camon-40.jpg","processor":"Helio G100 Ultimate","camera":"50MP OIS","battery":"5200mAh","charging":"45W","os":"Android 15","network":"4G"},
- {"name":"Tecno Spark 50","brand":"Tecno","price":60999,"ram":"","display":"","img":"tecno-spark-50.jpg"},
- {"name":"Tecno Spark 40 Pro Plus","brand":"Tecno","price":65999,"ram":"","display":"6.78-inch AMOLED, 144Hz","img":"tecno-spark-40-pro-plus.jpg","processor":"Helio G200","camera":"50MP","battery":"5200mAh","charging":"45W","os":"Android 15","network":"4G"},
- {"name":"Tecno Camon 50","brand":"Tecno","price":89999,"ram":"","display":"6.78-inch AMOLED, 144Hz","img":"tecno-camon-50.jpg","processor":"Helio G200 Ultimate","camera":"50MP OIS + 8MP","battery":"6150mAh","charging":"45W","os":"Android 16","network":"4G"},
- {"name":"Tecno Camon 50 Ultra","brand":"Tecno","price":119999,"ram":"12GB RAM · 256GB","display":"6.78-inch AMOLED, 144Hz","img":"tecno-camon-50-ultra.jpg","processor":"Dimensity 7400 Ultimate","camera":"50MP + 50MP + 8MP","front":"50MP","battery":"6500mAh","charging":"45W","os":"Android 16","network":"5G"},
- {"name":"Redmi 15C","brand":"Redmi","price":46999,"ram":"4GB RAM · 128GB","display":"6.9-inch IPS LCD, 120Hz","img":"xiaomi-redmi-15c.jpg","processor":"Helio G81 Ultra","camera":"50MP","front":"8MP","battery":"6000mAh","charging":"33W","os":"Android 15","network":"4G","sim":"Dual SIM","weight":"205g","release":"2025"},
- {"name":"Redmi 15","brand":"Redmi","price":54999,"ram":"8GB RAM · 128GB","display":"6.9-inch IPS LCD, 144Hz","img":"xiaomi-redmi-15.jpg","processor":"Snapdragon 685","camera":"50MP","battery":"7000mAh","os":"Android 15","network":"4G"},
- {"name":"Redmi Note 14","brand":"Redmi","price":57999,"ram":"8GB RAM · 128GB","display":"6.67-inch AMOLED, 120Hz","img":"xiaomi-redmi-note-14.jpg","processor":"Helio G99 Ultra","camera":"108MP","battery":"5500mAh","charging":"33W","os":"Android 14","network":"4G"},
- {"name":"Redmi Note 15","brand":"Redmi","price":69999,"ram":"8GB RAM · 128GB","display":"6.77-inch AMOLED, 120Hz","img":"xiaomi-redmi-note-15.jpg","processor":"Helio G100 Ultra","camera":"108MP","front":"20MP","battery":"6000mAh","charging":"33W","network":"4G"},
- {"name":"Redmi Note 15 Pro","brand":"Redmi","price":94999,"ram":"8GB RAM · 256GB","display":"AMOLED","img":"xiaomi-redmi-note-15-pro.jpg","processor":"Helio G200 Ultra","camera":"200MP","front":"32MP","battery":"6500mAh","charging":"45W","network":"4G"},
- {"name":"Realme Note 60","brand":"Realme","price":24999,"ram":"","display":"6.74-inch IPS LCD, 90Hz","img":"realme-note-60.jpg","processor":"Unisoc T612","camera":"32MP","front":"5MP","battery":"5000mAh","os":"Android 14","network":"4G"},
- {"name":"Realme C61","brand":"Realme","price":30999,"ram":"","display":"","img":"realme-c61.jpg","processor":"Unisoc T612","battery":"5000mAh","network":"4G"},
- {"name":"Realme C100i","brand":"Realme","price":44999,"ram":"4GB RAM · 64GB","display":"6.8-inch IPS LCD, 120Hz","img":"realme-c100i.jpg","processor":"Unisoc T7250","battery":"7000mAh","charging":"15W","os":"Android 16","network":"4G"},
- {"name":"Realme Note 70","brand":"Realme","price":39999,"ram":"","display":"6.7-inch, 90Hz","img":"realme-note-70.jpg","processor":"Unisoc T7250","network":"4G"},
- {"name":"Realme C71","brand":"Realme","price":49999,"ram":"6GB RAM · 128GB","display":"6.67-inch IPS LCD, 120Hz","img":"realme-c71.jpg","processor":"Unisoc T7250","camera":"50MP","front":"5MP","battery":"6300mAh","charging":"45W","os":"Android 15","network":"4G"},
- {"name":"Realme C75x","brand":"Realme","price":49999,"ram":"","display":"6.7-inch, 120Hz","img":"realme-c75x.jpg","battery":"5600mAh","charging":"45W"},
- {"name":"Realme C85","brand":"Realme","price":59999,"ram":"8GB RAM · 128GB","display":"LCD, 144Hz","img":"realme-c85.jpg","processor":"Snapdragon 685","camera":"50MP","battery":"7000mAh","charging":"45W"},
- {"name":"Realme C85 Pro","brand":"Realme","price":64999,"ram":"8GB RAM · 128GB","display":"AMOLED, 120Hz","img":"realme-c85-pro.jpg","processor":"Snapdragon 685","camera":"50MP","battery":"7000mAh","charging":"45W"},
- {"name":"Realme 14T","brand":"Realme","price":79999,"ram":"","display":"6.67-inch AMOLED, 120Hz","img":"realme-14t.jpg","processor":"Dimensity 6300","camera":"50MP","battery":"6000mAh","charging":"45W","network":"5G"},
- {"name":"Realme 15T","brand":"Realme","price":89999,"ram":"","display":"6.57-inch AMOLED, 120Hz","img":"realme-15t.jpg","processor":"Dimensity 6400 Max","camera":"50MP","battery":"7000mAh","charging":"60W","os":"Android 15","network":"5G"},
- {"name":"Realme 14","brand":"Realme","price":99999,"ram":"","display":"6.67-inch AMOLED, 120Hz","img":"realme-14.jpg","processor":"Snapdragon 6 Gen 4","camera":"50MP","battery":"6000mAh","charging":"45W","os":"Android 15","network":"5G"},
- {"name":"Realme 15","brand":"Realme","price":119999,"ram":"","display":"","img":"realme-15.jpg"},
- {"name":"Realme 16","brand":"Realme","price":129999,"ram":"","display":"","img":"realme-16.jpg"},
- {"name":"Realme 15 Pro","brand":"Realme","price":159999,"ram":"","display":"144Hz curved","img":"realme-15-pro.jpg","processor":"Snapdragon 7 Gen 4","battery":"7000mAh","charging":"80W"},
- {"name":"Realme 16 Pro","brand":"Realme","price":169999,"ram":"12GB RAM · 512GB","display":"6.78-inch","img":"realme-16-pro.jpg","processor":"Dimensity 7300 Max","battery":"7000mAh","charging":"80W","os":"Android 16","network":"5G"},
- {"name":"Realme GT 7T","brand":"Realme","price":169999,"ram":"","display":"6.8-inch AMOLED, 120Hz","img":"realme-gt-7t.jpg","processor":"Dimensity 8400 Max","camera":"50MP + 8MP","front":"32MP","battery":"7000mAh","charging":"120W","os":"Android 15","network":"5G"},
- {"name":"Realme GT 7","brand":"Realme","price":199999,"ram":"","display":"6.78-inch LTPO AMOLED, 120Hz","img":"realme-gt-7.jpg","processor":"Dimensity 9400e","camera":"50MP triple","os":"Android 15"}
+     {name:"Samsung Galaxy S26 Ultra",brand:"Samsung",price:387495,ram:"12GB RAM · 256GB",display:"6.9-inch LTPO AMOLED, 120Hz",battery:"5000mAh",camera:"200MP + 50MP + 50MP + 10MP",front:"12MP",processor:"Snapdragon 8 Elite Gen 5",charging:"60W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",colors:"Cobalt Violet, Sky Blue, Black, White",release:"2026",weight:"214g",
+   img:"samsung-galaxy-s26-ultra-new.jpg"},
+  {name:"Samsung Galaxy S26+",brand:"Samsung",price:330495,ram:"12GB RAM · 256GB",display:"6.7-inch LTPO AMOLED, 120Hz",battery:"4900mAh",camera:"50MP + 12MP + 10MP",front:"12MP",processor:"Exynos 2600",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",colors:"Cobalt Violet, Sky Blue, Black, White",release:"2026",weight:"190g",
+   img:"samsung-galaxy-s26-plus.jpg"},
+  {name:"Samsung Galaxy S26",brand:"Samsung",price:328995,ram:"12GB RAM · 256GB",display:"6.3-inch AMOLED, 120Hz",battery:"4300mAh",camera:"50MP + 12MP + 10MP",front:"12MP",processor:"Exynos 2600",charging:"25W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",release:"2026",weight:"167g",
+   img:"samsung-galaxy-s26.jpg"},
+  {name:"Samsung Galaxy S26 FE",brand:"Samsung",price:231995,ram:"8GB RAM · 128GB",display:"6.7-inch LTPO AMOLED, 120Hz",battery:"4900mAh",camera:"50MP + 12MP + 8MP",front:"N/A",processor:"Exynos 2500",charging:"45W",os:"Android 17",network:"5G",sim:"Dual SIM + eSIM",colors:"Black, Blue, Light Green",release:"2026",weight:"193g",
+   img:"samsung-samsung-galaxy-s26-fe.jpg"},
+  {name:"Samsung Galaxy S25 Ultra",brand:"Samsung",price:414999,ram:"12GB RAM · 256GB",display:"6.9-inch AMOLED, 120Hz",battery:"5000mAh",camera:"200MP + 50MP + 50MP + 10MP",front:"12MP",processor:"Snapdragon 8 Elite",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM + eSIM",release:"2025",weight:"218g",
+   img:"samsung-galaxy-s25-ultra-sm-s938.jpg"},
+  {name:"Samsung Galaxy S25",brand:"Samsung",price:284999,ram:"12GB RAM · 256GB",display:"6.2-inch AMOLED, 120Hz",battery:"4000mAh",camera:"50MP + 12MP + 10MP",front:"12MP",processor:"Snapdragon 8 Elite",charging:"25W",os:"Android 15",network:"5G",sim:"Dual SIM + eSIM",release:"2025",weight:"162g",
+   img:"samsung-galaxy-s25-sm-s931.jpg"},
+  {name:"Samsung Galaxy S25 FE",brand:"Samsung",price:219999,ram:"8GB RAM · 128GB",display:"6.7-inch AMOLED, 120Hz",battery:"4900mAh",camera:"50MP + 12MP + 8MP",front:"12MP",processor:"Exynos 2400",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",release:"2025",weight:"190g",
+   img:"samsung-galaxy-s25-fe.jpg"},
+  {name:"Samsung Galaxy A57",brand:"Samsung",price:165495,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED+, 120Hz",battery:"5000mAh",camera:"50MP + 12MP + 5MP",front:"12MP",processor:"Exynos 1680",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",colors:"Navy, Gray, Icyblue, Lilac",release:"2026",weight:"179g",
+   img:"samsung-galaxy-a57.jpg"},
+  {name:"Samsung Galaxy A37",brand:"Samsung",price:131495,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED, 120Hz",battery:"5000mAh",camera:"50MP + 8MP + 5MP",front:"12MP",processor:"Exynos 1480",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",release:"2026",weight:"196g",
+   img:"samsung-galaxy-a37.jpg"},
+  {name:"Samsung Galaxy A27",brand:"Samsung",price:109995,ram:"8GB RAM · 128GB",display:"6.7-inch Super AMOLED, 120Hz",battery:"5000mAh",camera:"50MP OIS + 5MP + 2MP",front:"12MP",processor:"Snapdragon 6 Gen 3",charging:"25W",os:"Android 16",network:"5G",sim:"Dual SIM",colors:"Black, Blue, Light Green, Light Pink",release:"2026",weight:"200g",
+   img:"samsung-galaxy-a27.jpg"},
+  {name:"Samsung Galaxy A56",brand:"Samsung",price:137999,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED, 120Hz",battery:"5000mAh",camera:"50MP + 12MP + 5MP",front:"12MP",processor:"Exynos 1580",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM + eSIM",release:"2025",weight:"198g",
+   img:"samsung-galaxy-a56-.jpg"},
+  {name:"Samsung Galaxy A36",brand:"Samsung",price:129999,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED, 120Hz",battery:"5000mAh",camera:"50MP + 8MP + 5MP",front:"12MP",processor:"Snapdragon 6 Gen 3",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM + eSIM",release:"2025",weight:"195g",
+   img:"samsung-galaxy-a36.jpg"},
+  {name:"Samsung Galaxy A26",brand:"Samsung",price:94999,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED, 120Hz",battery:"5000mAh",camera:"50MP + 8MP + 2MP",front:"13MP",processor:"Exynos 1380",charging:"25W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"200g",
+   img:"samsung-galaxy-a26.jpg"},
+  {name:"Samsung Galaxy A17 5G",brand:"Samsung",price:89995,ram:"8GB RAM · 256GB",display:"6.7-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP + 5MP + 2MP",front:"13MP",processor:"Exynos 1330",charging:"25W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"192g",
+   img:"samsung-galaxy-a17-5g.jpg"},
+  {name:"Samsung Galaxy A17",brand:"Samsung",price:62995,ram:"4GB RAM · 128GB",display:"6.7-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP + 5MP + 2MP",front:"13MP",processor:"Helio G99",charging:"25W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"192g",
+   img:"samsung-galaxy-a17.jpg"},
+  {name:"Samsung Galaxy A16",brand:"Samsung",price:54999,ram:"4GB RAM · 128GB",display:"6.7-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP + 5MP + 2MP",front:"13MP",processor:"Helio G99",charging:"25W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"200g",
+   img:"samsung-galaxy-a16-lte.jpg"},
+  {name:"Samsung Galaxy A15",brand:"Samsung",price:52999,ram:"8GB RAM · 256GB",display:"6.5-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP + 5MP + 2MP",front:"13MP",processor:"Helio G99",charging:"25W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Blue, Light Blue",release:"2023",weight:"200g",
+   img:"samsung-galaxy-a15-lte-.jpg"},
+  {name:"Samsung Galaxy A07",brand:"Samsung",price:36495,ram:"4GB RAM · 64GB",display:"6.7-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP + 2MP",front:"8MP",processor:"Helio G99",charging:"25W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"199g",
+   img:"samsung-galaxy-a07.jpg"},
+  {name:"Samsung Galaxy A06",brand:"Samsung",price:26999,ram:"4GB RAM · 64GB",display:"6.7-inch LCD, 60Hz",battery:"5000mAh",camera:"50MP + 2MP",front:"8MP",processor:"Helio G85",charging:"25W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"189g",
+   img:"samsung-galaxy-a06-1.jpg"},
+  {name:"Infinix Note 60 Ultra",brand:"Infinix",price:219999,ram:"12GB RAM · 256GB",display:"AMOLED",battery:"N/A",camera:"50MP OIS",front:"N/A",processor:"Dimensity 8400 Ultimate",charging:"N/A",os:"Android 16",network:"5G",sim:"Dual SIM + eSIM",colors:"Torino Black, Monza Red, Roma Silver, Amalfi Blue",release:"2026",weight:"N/A",
+   img:"infinix-note60-ultra--.jpg"},
+  {name:"Infinix Note 50 Pro+ 5G",brand:"Infinix",price:119999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5200mAh",camera:"50MP OIS + 50MP Periscope",front:"32MP",processor:"Dimensity 8350 Ultimate",charging:"100W",os:"Android 15",network:"5G",sim:"Dual SIM",colors:"Titanium Grey, Enchanted Purple, Racing Edition",release:"2025",weight:"209g",
+   img:"infinix-note50-pro-plus-5g.jpg"},
+  {name:"Infinix GT 10 Pro",brand:"Infinix",price:59999,ram:"8GB RAM · 256GB",display:"6.67-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Dimensity 8050",charging:"45W",os:"Android 13",network:"5G",sim:"Dual SIM",release:"2023",weight:"187g",
+   img:"infinix-gt-10-pro.jpg"},
+  {name:"Infinix Note 60 Pro",brand:"Infinix",price:111999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"6500mAh",camera:"50MP OIS + 8MP",front:"13MP",processor:"Snapdragon 7s Gen 4",charging:"90W",os:"Android 16",network:"5G",sim:"Dual SIM",colors:"Ocean Blue, Solar Orange, Titanium Mist, Torino Black",release:"2026",weight:"201g",
+   img:"infinix-note60-pro.jpg"},
+  {name:"Infinix Note 60",brand:"Infinix",price:92499,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED",battery:"N/A",camera:"50MP + 8MP",front:"13MP",processor:"Dimensity 7400 Ultimate",charging:"N/A",os:"Android 16",network:"5G",sim:"Dual SIM",release:"2026",weight:"N/A",
+   img:"infinix-note60-1.jpg"},
+  {name:"Infinix Note 60 Edge 5G",brand:"Infinix",price:83499,ram:"8GB RAM · 256GB",display:"6.78-inch Curved AMOLED, 120Hz",battery:"6500mAh",camera:"50MP",front:"13MP",processor:"Dimensity 7100",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM",release:"2026",weight:"190g",
+   img:"infinix-note-edge.jpg"},
+  {name:"Infinix GT 50 Pro",brand:"Infinix",price:152499,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"6500mAh",camera:"50MP OIS + 8MP",front:"13MP",processor:"Dimensity 8400 Ultimate",charging:"45W (30W wireless)",os:"Android 16",network:"5G",sim:"Dual SIM",release:"2026",weight:"N/A",
+   img:"infinix-gt50-pro.jpg"},
+  {name:"Infinix Hot 70",brand:"Infinix",price:54999,ram:"8GB RAM · 128GB",display:"6.78-inch IPS LCD, 120Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Helio G100 Ultimate",charging:"45W",os:"Android 16",network:"4G",sim:"Dual SIM",colors:"Thermo Orange, Blue",release:"2026",weight:"195g",
+   img:"infinix-hot70-4g.jpg"},
+  {name:"Infinix Hot 70 Pro",brand:"Infinix",price:69999,ram:"8GB RAM · 256GB",display:"6.76-inch, 120Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Dimensity 7100",charging:"45W",os:"Android 16",network:"5G",sim:"Dual SIM",release:"2026",weight:"N/A",
+   img:"infinix-hot-70-pro.jpg"},
+  {name:"Infinix Smart 20",brand:"Infinix",price:32599,ram:"4GB RAM · 128GB",display:"6.78-inch IPS LCD, 120Hz",battery:"5200mAh",camera:"8MP",front:"8MP",processor:"Helio G81 Ultimate",charging:"15W",os:"Android 16",network:"4G",sim:"Dual SIM",release:"2026",weight:"188g",
+   img:"infinix-smart20.jpg"},
+  {name:"Infinix Smart 10",brand:"Infinix",price:29799,ram:"4GB RAM · 128GB",display:"6.67-inch LCD, 120Hz",battery:"5000mAh",camera:"13MP",front:"5MP",processor:"Unisoc T7250",charging:"15W",os:"Android 15 Go",network:"4G",sim:"Dual SIM",release:"2025",weight:"N/A",
+   img:"infinix-smart-10.jpg"},
+  {name:"Infinix GT 30",brand:"Infinix",price:79999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5500mAh",camera:"64MP",front:"13MP",processor:"Dimensity 7400",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"N/A",
+   img:"infinix-gt-30.jpg"},
+  {name:"Infinix Note 50s 5G+",brand:"Infinix",price:59999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5500mAh",camera:"64MP + 2MP",front:"13MP",processor:"Dimensity 7300 Ultimate",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM",colors:"Marine Blue, Titanium Grey, Ruby Red",release:"2025",weight:"180g",
+   img:"infinix-note-50s.jpg"},
+  {name:"Infinix Smart 9",brand:"Infinix",price:26999,ram:"4GB RAM · 128GB",display:"6.7-inch LCD, 90Hz",battery:"5000mAh",camera:"13MP",front:"8MP",processor:"Helio G50",charging:"15W",os:"Android 14 Go",network:"4G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-smart-9.jpg"},
+  {name:"Infinix Smart 9 HD",brand:"Infinix",price:21999,ram:"3GB RAM · 64GB",display:"6.7-inch LCD, 60Hz",battery:"5000mAh",camera:"13MP",front:"8MP",processor:"Helio G50",charging:"10W",os:"Android 14 Go",network:"4G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-smart-9-hd.jpg"},
+  {name:"Infinix Smart 8 Plus",brand:"Infinix",price:27999,ram:"4GB RAM · 128GB",display:"6.6-inch LCD, 90Hz",battery:"5000mAh",camera:"13MP",front:"8MP",processor:"Helio G36",charging:"10W",os:"Android 13 Go",network:"4G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-smart-8-plus.jpg"},
+  {name:"Infinix Note 40 5G",brand:"Infinix",price:62999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Dimensity 7020",charging:"33W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-note-40-5g.jpg"},
+  {name:"Infinix Hot 50 Pro+",brand:"Infinix",price:54999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G100",charging:"45W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-hot-50-pro-plus.jpg"},
+  {name:"Infinix GT 20 Pro",brand:"Infinix",price:99999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Dimensity 8200 Ultimate",charging:"45W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-gt-20-pro.jpg"},
+  {name:"Infinix Zero 40 5G",brand:"Infinix",price:109999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5000mAh",camera:"50MP",front:"50MP",processor:"Dimensity 8200 Ultimate",charging:"45W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-zero-40-5g.jpg"},
+  {name:"Infinix Zero Flip",brand:"Infinix",price:169999,ram:"8GB RAM · 512GB",display:"6.9-inch Foldable AMOLED, 120Hz",battery:"4720mAh",camera:"50MP",front:"50MP",processor:"Dimensity 8020",charging:"70W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"N/A",
+   img:"infinix-zero-flip.jpg"},
+  {name:"Infinix Note 30 5G",brand:"Infinix",price:49999,ram:"8GB RAM · 256GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"108MP",front:"16MP",processor:"Dimensity 6080",charging:"45W",os:"Android 13",network:"5G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-note-30-5g.jpg"},
+  {name:"Infinix Note 30 Pro",brand:"Infinix",price:57999,ram:"8GB RAM · 256GB",display:"6.67-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G99",charging:"45W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-note-30-pro.jpg"},
+  {name:"Infinix Note 30 VIP",brand:"Infinix",price:69999,ram:"12GB RAM · 256GB",display:"6.67-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Dimensity 8050",charging:"68W",os:"Android 13",network:"5G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-x6710-note-30-vip.jpg"},
+  {name:"Infinix Zero 30 4G",brand:"Infinix",price:74999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5000mAh",camera:"108MP",front:"50MP",processor:"Helio G99",charging:"68W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-zero-30-4g.jpg"},
+  {name:"Infinix Hot 30 5G",brand:"Infinix",price:39999,ram:"8GB RAM · 128GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Dimensity 6020",charging:"18W",os:"Android 13",network:"5G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-hot-30-5g.jpg"},
+  {name:"Infinix Hot 30i",brand:"Infinix",price:26999,ram:"4GB RAM · 128GB",display:"6.56-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G37",charging:"10W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-hot-30i.jpg"},
+  {name:"Infinix Hot 30 Play",brand:"Infinix",price:25999,ram:"4GB RAM · 128GB",display:"6.82-inch LCD, 90Hz",battery:"6000mAh",camera:"13MP",front:"8MP",processor:"Helio G37",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-hot-30-play-nfc.jpg"},
+  {name:"Infinix Note 12 Pro",brand:"Infinix",price:47999,ram:"8GB RAM · 256GB",display:"6.7-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"16MP",processor:"Helio G99",charging:"33W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2023",weight:"N/A",
+   img:"infinix-note-12-pro.jpg"},
+  {name:"Infinix Zero 20",brand:"Infinix",price:54999,ram:"8GB RAM · 256GB",display:"6.7-inch AMOLED, 60Hz",battery:"4500mAh",camera:"108MP",front:"60MP",processor:"Helio G99",charging:"33W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-zero-20.jpg"},
+  {name:"Infinix Note 12",brand:"Infinix",price:39999,ram:"8GB RAM · 128GB",display:"6.7-inch AMOLED, 60Hz",battery:"5000mAh",camera:"50MP",front:"16MP",processor:"Helio G88",charging:"33W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-note-12.jpg"},
+  {name:"Infinix Note 11",brand:"Infinix",price:34999,ram:"6GB RAM · 128GB",display:"6.7-inch AMOLED, 60Hz",battery:"5000mAh",camera:"50MP",front:"16MP",processor:"Helio G88",charging:"33W",os:"Android 11",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-note-11.jpg"},
+  {name:"Infinix Hot 20",brand:"Infinix",price:27999,ram:"4GB RAM · 128GB",display:"6.82-inch LCD, 90Hz",battery:"5000mAh",camera:"13MP",front:"8MP",processor:"Helio G37",charging:"18W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-hot-20.jpg"},
+  {name:"Infinix Hot 20i",brand:"Infinix",price:22999,ram:"4GB RAM · 64GB",display:"6.6-inch LCD, 90Hz",battery:"5000mAh",camera:"13MP",front:"5MP",processor:"Helio G25",charging:"10W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-hot-20i.jpg"},
+  {name:"Infinix Hot 12",brand:"Infinix",price:26999,ram:"4GB RAM · 128GB",display:"6.82-inch LCD, 90Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Helio G85",charging:"18W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-hot-12.jpg"},
+  {name:"Infinix Hot 12i",brand:"Infinix",price:21999,ram:"4GB RAM · 64GB",display:"6.6-inch LCD, 60Hz",battery:"5000mAh",camera:"13MP",front:"8MP",processor:"Helio G85",charging:"10W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-hot-12i.jpg"},
+  {name:"Infinix Smart 6",brand:"Infinix",price:15999,ram:"2GB RAM · 32GB",display:"6.6-inch LCD, 60Hz",battery:"5000mAh",camera:"8MP",front:"5MP",processor:"Helio A22",charging:"10W",os:"Android 11 Go",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-smart-6.jpg"},
+  {name:"Infinix Smart 6 Plus",brand:"Infinix",price:17999,ram:"2GB RAM · 64GB",display:"6.82-inch LCD, 60Hz",battery:"5000mAh",camera:"8MP",front:"5MP",processor:"Helio A22",charging:"10W",os:"Android 11 Go",network:"4G",sim:"Dual SIM",release:"2022",weight:"N/A",
+   img:"infinix-smart-6-plus.jpg"},
+  {name:"Infinix Note 10",brand:"Infinix",price:29999,ram:"6GB RAM · 128GB",display:"6.95-inch AMOLED, 60Hz",battery:"5000mAh",camera:"48MP",front:"16MP",processor:"Helio G85",charging:"33W",os:"Android 11",network:"4G",sim:"Dual SIM",release:"2021",weight:"N/A",
+   img:"infinix-note-10.jpg"},
+  {name:"Infinix Hot 11",brand:"Infinix",price:22999,ram:"4GB RAM · 64GB",display:"6.82-inch LCD, 90Hz",battery:"6000mAh",camera:"13MP",front:"8MP",processor:"Helio G37",charging:"18W",os:"Android 11",network:"4G",sim:"Dual SIM",release:"2021",weight:"N/A",
+   img:"infinix-hot-11.jpg"},
+  {name:"Infinix Hot 11s",brand:"Infinix",price:24999,ram:"4GB RAM · 64GB",display:"6.78-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G88",charging:"18W",os:"Android 11",network:"4G",sim:"Dual SIM",release:"2021",weight:"N/A",
+   img:"infinix-hot-11s.jpg"},
+  {name:"Infinix Hot 10",brand:"Infinix",price:19999,ram:"4GB RAM · 64GB",display:"6.78-inch LCD, 90Hz",battery:"5200mAh",camera:"48MP",front:"8MP",processor:"Helio G70",charging:"18W",os:"Android 10",network:"4G",sim:"Dual SIM",release:"2020",weight:"N/A",
+   img:"infinix-hot-10.jpg"},
+  {name:"Infinix Hot 10S",brand:"Infinix",price:21999,ram:"4GB RAM · 64GB",display:"6.82-inch LCD, 90Hz",battery:"6000mAh",camera:"48MP",front:"8MP",processor:"Helio G85",charging:"18W",os:"Android 11",network:"4G",sim:"Dual SIM",release:"2021",weight:"N/A",
+   img:"infinix-hot-10s.jpg"},
+  {name:"Infinix Zero 5G",brand:"Infinix",price:39999,ram:"8GB RAM · 128GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"64MP",front:"16MP",processor:"Dimensity 900",charging:"33W",os:"Android 12",network:"5G",sim:"Dual SIM",release:"2021",weight:"N/A",
+   img:"infinix-zero-5g.jpg"},
+  {name:"Infinix Smart 5",brand:"Infinix",price:13999,ram:"2GB RAM · 32GB",display:"6.82-inch LCD, 60Hz",battery:"6000mAh",camera:"13MP",front:"8MP",processor:"Helio A25",charging:"10W",os:"Android 10",network:"4G",sim:"Dual SIM",release:"2020",weight:"N/A",
+   img:"infinix-smart-5.jpg"},
+  {name:"Infinix Note 40 Pro",brand:"Infinix",price:64999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G99",charging:"45W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"195g",
+   img:"infinix-note-40-pro-4g.jpg"},
+  {name:"Infinix Note 40 Pro+ 5G",brand:"Infinix",price:84999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"4600mAh",camera:"108MP",front:"32MP",processor:"Dimensity 7020",charging:"100W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"196g",
+   img:"infinix-note-40-pro-plus-5g.jpg"},
+  {name:"Infinix Note 40X 5G",brand:"Infinix",price:47999,ram:"8GB RAM · 256GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"108MP",front:"8MP",processor:"Dimensity 6300",charging:"18W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"195g",
+   img:"infinix-note-40x-5g.jpg"},
+  {name:"Infinix Note 30",brand:"Infinix",price:42999,ram:"8GB RAM · 128GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"108MP",front:"16MP",processor:"Helio G99",charging:"45W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"205g",
+   img:"infinix-note-30.jpg"},
+  {name:"Infinix Hot 40",brand:"Infinix",price:34999,ram:"8GB RAM · 256GB",display:"6.78-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G88",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"200g",
+   img:"infinix-hot-40.jpg"},
+  {name:"Infinix Hot 40i",brand:"Infinix",price:29999,ram:"8GB RAM · 128GB",display:"6.56-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Unisoc T606",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"185g",
+   img:"infinix-hot-40i.jpg"},
+  {name:"Infinix Hot 30",brand:"Infinix",price:31999,ram:"8GB RAM · 128GB",display:"6.78-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G88",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"200g",
+   img:"infinix-hot-30.jpg"},
+  {name:"Infinix Smart 8",brand:"Infinix",price:24999,ram:"4GB RAM · 128GB",display:"6.6-inch LCD, 90Hz",battery:"5000mAh",camera:"13MP",front:"5MP",processor:"Helio G36",charging:"10W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"189g",
+   img:"infinix-smart-8.jpg"},
+  {name:"Infinix Smart 7",brand:"Infinix",price:19999,ram:"3GB RAM · 64GB",display:"6.6-inch LCD, 60Hz",battery:"6000mAh",camera:"13MP",front:"5MP",processor:"Unisoc SC9863A",charging:"10W",os:"Android 12",network:"4G",sim:"Dual SIM",release:"2022",weight:"200g",
+   img:"infinix-smart-7.jpg"},
+  {name:"Infinix Zero 30 5G",brand:"Infinix",price:89999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5000mAh",camera:"108MP",front:"50MP",processor:"Dimensity 8020",charging:"68W",os:"Android 13",network:"5G",sim:"Dual SIM",release:"2023",weight:"195g",
+   img:"infinix-zero-30-5g.jpg"},
+  {name:"Infinix Hot 60 Pro",brand:"Infinix",price:64499,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5160mAh",camera:"50MP",front:"13MP",processor:"Helio G200",charging:"45W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"185g",
+   img:"infinix-hot-60-pro.jpg"},
+  {name:"Infinix Hot 60 Pro+",brand:"Infinix",price:72999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5160mAh",camera:"50MP",front:"13MP",processor:"Helio G200",charging:"45W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"180g",
+   img:"infinix-hot-60-pro-plus.jpg"},
+  {name:"Infinix Hot 60i",brand:"Infinix",price:50499,ram:"6GB RAM · 128GB",display:"6.75-inch LCD, 120Hz",battery:"5160mAh",camera:"50MP",front:"8MP",processor:"Helio G81 Ultimate",charging:"18W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"190g",
+   img:"infinix-hot-60i.jpg"},
+  {name:"Infinix Hot 60 5G+",brand:"Infinix",price:49999,ram:"8GB RAM · 128GB",display:"6.7-inch LCD, 120Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Dimensity 6400",charging:"18W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"195g",
+   img:"infinix-hot60-5g.jpg"},
+  {name:"Infinix Note 40",brand:"Infinix",price:54999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G99",charging:"45W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"195g",
+   img:"infinix-note-40-4g-.jpg"},
+  {name:"Infinix Note 50 Pro",brand:"Infinix",price:82999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5200mAh",camera:"50MP",front:"32MP",processor:"Helio G100 Ultimate",charging:"90W",os:"Android 15",network:"4G",sim:"Dual SIM",release:"2025",weight:"198g",
+   img:"infinix-note50-pro.jpg"},
+  {name:"Infinix Note 50x 5G",brand:"Infinix",price:49999,ram:"8GB RAM · 128GB",display:"6.67-inch LCD, 120Hz",battery:"5500mAh",camera:"50MP",front:"8MP",processor:"Dimensity 6300",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"190g",
+   img:"infinix-note-50x.jpg"},
+  {name:"Infinix Hot 50 Pro",brand:"Infinix",price:49999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G100",charging:"33W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"190g",
+   img:"infinix-hot-50-pro-4g.jpg"},
+  {name:"Infinix Hot 50 5G",brand:"Infinix",price:44999,ram:"8GB RAM · 128GB",display:"6.7-inch LCD, 120Hz",battery:"5000mAh",camera:"48MP",front:"8MP",processor:"Dimensity 6300",charging:"18W",os:"Android 14",network:"5G",sim:"Dual SIM",release:"2024",weight:"188g",
+   img:"infinix-hot-50-5g-x6720-.jpg"},
+  {name:"Infinix Hot 50i",brand:"Infinix",price:32999,ram:"6GB RAM · 128GB",display:"6.7-inch LCD, 120Hz",battery:"5000mAh",camera:"48MP",front:"8MP",processor:"Helio G81 Ultimate",charging:"18W",os:"Android 14",network:"4G",sim:"Dual SIM",release:"2024",weight:"190g",
+   img:"infinix-hot-50i.jpg"},
+  {name:"Infinix Hot 40 Pro",brand:"Infinix",price:42999,ram:"8GB RAM · 256GB",display:"6.78-inch LCD, 120Hz",battery:"5000mAh",camera:"108MP",front:"32MP",processor:"Helio G99",charging:"33W",os:"Android 13",network:"4G",sim:"Dual SIM",release:"2023",weight:"199g",
+   img:"infinix-hot-40-pro.jpg"},
+  {name:"Infinix GT 30 Pro",brand:"Infinix",price:99999,ram:"12GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5500mAh",camera:"108MP",front:"13MP",processor:"Dimensity 8350 Ultimate",charging:"45W",os:"Android 15",network:"5G",sim:"Dual SIM",release:"2025",weight:"200g",
+   img:"infinix-gt30-pro.jpg"},
+  {name:"Infinix Note 50",brand:"Infinix",price:74999,ram:"8GB RAM · 256GB",display:"6.78-inch AMOLED, 144Hz",battery:"5000mAh",camera:"50MP",front:"32MP",processor:"Helio G99",charging:"45W",os:"Android 15",network:"4G",sim:"Dual SIM",colors:"Black, Blue, Green",release:"2025",weight:"195g",
+   img:"infinix-note-50.jpg"},
+  {name:"Infinix Hot 50",brand:"Infinix",price:39999,ram:"8GB RAM · 128GB",display:"6.78-inch FHD+ LCD, 120Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Helio G99",charging:"18W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Green, Blue",release:"2024",weight:"199g",
+   img:"infinix-hot-50.jpg"},
+  {name:"Samsung Galaxy A15",brand:"Samsung",price:54499,ram:"8GB RAM · 256GB",display:"6.5-inch Super AMOLED, 90Hz",battery:"5000mAh",camera:"50MP",front:"13MP",processor:"Helio G99",charging:"25W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Blue, Light Blue",release:"2023",weight:"200g",
+   img:"samsung-galaxy-a15-lte-.jpg"},
+  {name:"Vivo Y28",brand:"Vivo",price:45999,ram:"8GB RAM · 128GB",display:"6.68-inch LCD, 90Hz",battery:"6000mAh",camera:"50MP",front:"8MP",processor:"Helio G85",charging:"44W",os:"Android 14",network:"4G",sim:"Dual SIM",colors:"Black, Green",release:"2024",weight:"199g",
+   img:"vivo-y28-4g.jpg"},
+  {name:"Tecno Spark 20",brand:"Tecno",price:34999,ram:"8GB RAM · 256GB",display:"6.56-inch LCD, 90Hz",battery:"5000mAh",camera:"50MP",front:"32MP",processor:"Helio G85",charging:"18W",os:"Android 13",network:"4G",sim:"Dual SIM",colors:"Black, Green, Blue",release:"2024",weight:"188g",
+   img:"tecno-spark-20.jpg"},
+  {name:"Redmi Note 13",brand:"Redmi",price:59999,ram:"8GB RAM · 256GB",display:"6.67-inch AMOLED, 120Hz",battery:"5000mAh",camera:"108MP",front:"16MP",processor:"Snapdragon 685",charging:"33W",os:"Android 13",network:"4G",sim:"Dual SIM",colors:"Black, Blue, Gold",release:"2024",weight:"188g",
+   img:"xiaomi-redmi-note-13.jpg"},
+  {name:"Realme C67",brand:"Realme",price:49999,ram:"8GB RAM · 128GB",display:"6.72-inch LCD, 90Hz",battery:"5000mAh",camera:"108MP",front:"8MP",processor:"Snapdragon 685",charging:"33W",os:"Android 13",network:"4G",sim:"Dual SIM",colors:"Green, Black",release:"2023",weight:"190g",
+   img:"realme-c67.jpg"},
+  {name:"OPPO A78",brand:"OPPO",price:62999,ram:"8GB RAM · 256GB",display:"6.43-inch AMOLED, 90Hz",battery:"5000mAh",camera:"50MP",front:"8MP",processor:"Snapdragon 680",charging:"33W",os:"Android 13",network:"4G",sim:"Dual SIM",colors:"Black, Blue",release:"2023",weight:"180g",
+   img:"oppo-a78.jpg"}
 ];
-function art(n){
-  const safe = String(n).replace(/[&<>]/g, ' ');
-  return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250"><rect width="320" height="250" rx="18" fill="#f2f5fb"/><rect x="128" y="22" width="64" height="128" rx="13" fill="#d9e1ef" stroke="#aab8cf" stroke-width="3"/><rect x="134" y="31" width="52" height="108" rx="8" fill="#fff"/><circle cx="160" cy="145" r="2" fill="#9aa9c0"/><text x="160" y="184" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#52627c">IMAGE NOT AVAILABLE</text><text x="160" y="207" text-anchor="middle" font-family="Arial" font-size="12" fill="#26364f">${safe}</text><text x="160" y="230" text-anchor="middle" font-family="Arial" font-size="9" fill="#71809a">TOYO MOBILE</text></svg>`);
-}
-const phoneImageCache = (()=>{try{return JSON.parse(localStorage.getItem('toyoPhoneImages')||'{}')}catch(e){return {}}})();
-const phoneImagePending = new Map();
-function phoneImageKey(name){return 'toyo_img_'+String(name).toLowerCase().replace(/[^a-z0-9]+/g,'_');}
-function normalizeImageWords(value){return String(value).toLowerCase().replace(/\.(jpe?g|png|webp|svg)$/i,'').replace(/[^a-z0-9]+/g,' ').trim().split(/\s+/).filter(Boolean);}
-function commonsCandidateMatches(title, phoneName){
-  const ignore = new Set(['mobile','phone','smartphone','dual','sim','edition','global','version','5g','4g']);
-  const wanted = normalizeImageWords(phoneName).filter(t=>!ignore.has(t));
-  const found = new Set(normalizeImageWords(title));
-  // Every meaningful brand/model token must be present: no fuzzy/partial matches.
-  return wanted.length >= 2 && wanted.every(token=>found.has(token));
-}
-async function findLicensedPhoneImage(phoneName){
-  const query = '"'+phoneName+'"';
-  const url = 'https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='+encodeURIComponent(query)+'&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=640&format=json&origin=*';
-  const controller = new AbortController();
-  const timeout = setTimeout(()=>controller.abort(),10000);
-  try{
-    const response = await fetch(url,{signal:controller.signal});
-    if(!response.ok) throw new Error('Image search unavailable');
-    const data = await response.json();
-    const pages = Object.values(data.query?.pages || {});
-    const page = pages.find(item => commonsCandidateMatches(item.title,phoneName) && item.imageinfo?.[0]?.thumburl);
-    if(!page) return null;
-    const info = page.imageinfo[0];
-    const meta = info.extmetadata || {};
-    const license = meta.LicenseShortName?.value || '';
-    // Only accept clearly identified Creative Commons / public-domain licenses.
-    if(!/^(CC0|Public domain|CC BY|CC BY-SA|CC BY-ND|CC BY-NC|CC BY-NC-SA|CC BY-NC-ND)/i.test(license)) return null;
-    return {url:info.thumburl,title:page.title,license,artist:meta.Artist?.value || ''};
-  } finally { clearTimeout(timeout); }
-}
-function showPhoneImageEverywhere(phoneName, result){
-  const key=phoneImageKey(phoneName);
-  document.querySelectorAll('img[data-phone-image-key="'+key+'"]').forEach(img=>{
-    img.onerror=()=>{img.onerror=null;img.src=art(phoneName);img.dataset.imageState='placeholder';};
-    img.src=result?.url || art(phoneName);
-    img.dataset.imageState=result?'commons':'placeholder';
-    if(result) img.title=(result.title||phoneName)+' — '+result.license;
-  });
-}
-async function handlePhoneImageError(img, phoneName){
-  const key=phoneImageKey(phoneName);
-  img.onerror=null;
-  img.src=art(phoneName);
-  img.dataset.imageState='placeholder';
-  img.dataset.phoneImageKey=key;
-  if(phoneImageCache[key]){showPhoneImageEverywhere(phoneName,phoneImageCache[key].url?phoneImageCache[key]:null);return;}
-  if(phoneImagePending.has(key)) return;
-  const task=(async()=>{
-    try{
-      const result=await findLicensedPhoneImage(phoneName);
-      if(result){
-        phoneImageCache[key]=result;
-        try{localStorage.setItem('toyoPhoneImages',JSON.stringify(phoneImageCache));}catch(e){}
-        showPhoneImageEverywhere(phoneName,result);
-      } else {
-        phoneImageCache[key]={noMatch:true};
-        try{localStorage.setItem('toyoPhoneImages',JSON.stringify(phoneImageCache));}catch(e){}
-        showPhoneImageEverywhere(phoneName,null);
-      }
-    }catch(error){
-      console.warn('Phone image lookup unavailable:',phoneName,error);
-      showPhoneImageEverywhere(phoneName,null);
-    }
-  })();
-  phoneImagePending.set(key,task);
-  try{await task;}finally{phoneImagePending.delete(key);}
+
+const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 160"><rect x="20" y="8" width="60" height="144" rx="10" fill="#2a2038" stroke="#bd65ff" stroke-width="3"/><rect x="26" y="20" width="48" height="120" rx="4" fill="#120c1c"/><circle cx="50" cy="14" r="2" fill="#bd65ff"/></svg>');
+
+function imgCandidates(img){
+  const b = img.replace('.jpg','');
+  const b2 = b.replace(/-(\d)/,'$1');
+  const suf = ['','-','-4g','-5g','-4g-','-5g-'];
+  const list = [];
+  [b,b2].forEach(x => suf.forEach(s => {
+    const n = x + s + '.jpg';
+    if(!list.includes(n)) list.push(n);
+  }));
+  return list;
 }
 function imgTag(p){
-  const name = String(p.name).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
-  return `<img src="images/${p.img}" alt="${p.name}" loading="lazy" data-phone-image-key="${phoneImageKey(p.name)}" onerror="handlePhoneImageError(this, '${name}')">`;
+  const c = imgCandidates(p.img);
+  return `<img src="${GS + c[0]}" data-img="${p.img}" data-step="0" alt="${p.name}" referrerpolicy="no-referrer" loading="lazy" onerror="imgErr(this)">`;
 }
+function imgErr(el){
+  const c = imgCandidates(el.dataset.img);
+  const s = parseInt(el.dataset.step) + 1;
+  el.dataset.step = s;
+  if(s < c.length){
+    el.src = GS + c[s];
+  } else if(s === c.length){
+    el.src = 'images/' + el.dataset.img;
+  } else {
+    el.onerror = null;
+    el.src = FALLBACK;
+  }
+}
+
 const grid = document.getElementById('phoneGrid');
 const count = document.getElementById('count');
 const empty = document.getElementById('empty');
@@ -508,12 +431,78 @@ function outsideClose(e){ if(e.target.id==='modal') closeDetails(); }
 
 fillCompare();
 
+const FIX = {
+  "infinix-hot-50.jpg":"infinix-hot-50-4g.jpg",
+  "infinix-note-50.jpg":"infinix-note50.jpg",
+  "realme-c67.jpg":"realme-c67-lte.jpg",
+  "oppo-a78.jpg":"oppo-a78-4g.jpg",
+  "infinix-note-40-pro-4g.jpg":"infinix-note-40-pro-4g-.jpg",
+  "infinix-note-40-pro-plus-5g.jpg":"infinix-note-40-pro-plus-5g-.jpg",
+  "infinix-note-40x-5g.jpg":"infinix-note40x-5g.jpg",
+  "infinix-note-30.jpg":"infinix-note30-4g.jpg",
+  "infinix-smart-8.jpg":"infinix-smart8.jpg",
+  "infinix-zero-30-5g.jpg":"infinix-zero30-5g.jpg"
+};
+phones.forEach(p => { if(FIX[p.img]) p.img = FIX[p.img]; });
 
 renderPhones();
 </script>
+   <script>
+const MORE = {
+OPPO:"A5i:30999,A5x:31999,A6x:33999,A5:42999,A6c:46999,A5 Pro:54999,A6k:56999,A6:74999,A6 Pro:74999,Reno 13F:79999,A6s:99999,Reno 14F:99999,A6s Pro:119999,Reno 15F:134999,Reno 13:149999,Reno 16F:179999,Reno 15:189999,Reno 16:219999,Reno 15 Pro:249999",
+Vivo:"Y04:30999,Y19s:36999,Y05:44999,Y31d:69999,V50 Lite:73999,V60 Lite:76999,V40e:99999,Y500:99999,V70 FE:124999,V50:139999,V40:139999,V80 Lite:145999,V60:149999,X200 FE:219999,X300 FE:269999,X200 Pro:329999,X300 Pro:349999,X Fold5:569999",
+Tecno:"Spark Go 2:26999,Spark 40C:29999,Spark 40:43999,Camon 40:57999,Spark 50:60999,Spark 40 Pro Plus:65999,Camon 50:89999,Camon 50 Ultra:119999",
+Redmi:"15C:39999,15:54999,Note 14:57999,Note 15:69999,Note 15 Pro:82999",
+Realme:"Note 60:24999,C61:30999,C100i:34999,Note 70:39999,C71:44999,C75x:49999,C85:59999,C85 Pro:64999,14T:79999,15T:89999,14:99999,15:119999,16:129999,15 Pro:159999,16 Pro:169999,GT 7T:169999,GT 7:199999"
+};
+Object.entries(MORE).forEach(([brand,list]) => list.split(",").forEach(item => {
+  const [m,price] = item.split(":");
+  const name = brand+" "+m;
+  if (phones.some(p => p.name === name)) return;
+  const img = (brand==="Redmi" ? "xiaomi-redmi" : brand.toLowerCase())+"-"+m.toLowerCase().replace(/ /g,"-")+".jpg";
+  phones.push({name, brand, price:+price, ram:"", display:"", img});
+}));
+const a15 = phones.map(p=>p.name).lastIndexOf("Samsung Galaxy A15");
+if (a15 !== phones.findIndex(p=>p.name==="Samsung Galaxy A15")) phones.splice(a15,1);
+fillCompare();
+renderPhones();
+</script>
+</body>
+   <style>
+:root{--rain:#0a52d6}
+.hero{background:#eef4ff;padding:22px 16px}
+.hero h1{margin:0;font-size:30px;color:#111}
+.hero h1 span{color:var(--rain)}
+.hero p{font-size:13px;color:#4a5270}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;background:#fff;border-top:1px solid var(--line)}
+.bar button{flex:1;border:0;background:none;padding:12px 0;font-size:12px;font-weight:bold;color:var(--rain)}
+body{padding-bottom:55px}
+.card{box-shadow:0 3px 12px #0a2a7a14}
+@media(max-width:700px){
+.layout{grid-template-columns:minmax(0,1fr)}
+.sidebar{position:static;display:flex;gap:6px;overflow-x:auto}
+.sidebar h3{display:none}
+.sidebar .brand-btn{width:auto;flex-shrink:0;margin:0;padding:10px 14px}
+}
+</style>
+<nav class="bar">
+<button onclick="scrollTo({top:0,behavior:'smooth'})">Home</button>
+<button onclick="listTitle.scrollIntoView({behavior:'smooth'})">Mobiles</button>
+<button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare</button>
+<button onclick="search.focus()">Search</button>
+</nav>
 <script>
 document.querySelector('header').insertAdjacentHTML('afterend','<div class="hero"><h1>Find. Compare.<br><span>Buy Smart.</span></h1><p>Latest mobile prices and specifications in Pakistan.</p></div>');
 </script>
+   <style>
+.strip{padding:0 12px}
+.strip h2{font-size:18px;color:#111}
+.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.row .card{flex:0 0 140px;padding:8px;font-size:12px}
+.row .art{height:120px}
+.row b{display:block;color:var(--rain);margin-top:4px}
+.tile{flex:0 0 auto;padding:16px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#0a2a7a;font-weight:900}
+</style>
 <script>
 (()=>{
 const top5=["Samsung Galaxy S26 Ultra","Samsung Galaxy A57","Infinix Note 60 Pro","Infinix Hot 70","Vivo Y28"];
@@ -527,6 +516,15 @@ document.querySelector('.hero').insertAdjacentHTML('afterend',
   `<div class="strip"><h2>🔥 Trending Mobiles</h2><div class="row">${cards}</div><h2>Top Brands</h2><div class="row">${brands}</div></div>`);
 })();
 </script>
+   <style>
+.hi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.hi div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px}
+.hi small{display:block;color:var(--rain);font-weight:bold}
+.cmp{table-layout:fixed;margin-top:14px}
+.cmp td,.cmp th{font-size:11px;padding:8px 4px;border:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
+.cmp td:first-child{width:28%;font-weight:bold}
+.cmp img{width:100%;height:100px;object-fit:contain}
+</style>
 <script>
 const oldOpen=openDetails;
 openDetails=function(i){
@@ -550,7 +548,7 @@ comparePhones=function(){
   out.innerHTML=`<table class="cmp"><tr><td></td>${[a,b].map(p=>`<th>${imgTag(p)}<br>${p.name}<br>Rs. ${p.price.toLocaleString()}</th>`).join('')}</tr>${rows}</table>`;
 };
 </script>
-<script>
+   <script>
 (()=>{
 history.scrollRestoration='manual';
 history.replaceState({brand:''},'');
@@ -577,6 +575,13 @@ window.addEventListener('popstate',e=>{
 });
 })();
 </script>
+   <style>
+footer{background:#0f172a;color:#cbd5e1;border:0;margin-top:20px}
+footer strong{font-size:18px;color:#fff}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
+.links button{background:none;border:1px solid #334155;border-radius:8px;color:#fff;padding:8px 12px}
+#sort{margin-bottom:12px}
+</style>
 <script>
 (()=>{
 document.querySelector('.filters').insertAdjacentHTML('afterend',
@@ -594,6 +599,10 @@ const links=["Samsung","Infinix","OPPO","Vivo","Tecno","Redmi","Realme"].map(b=>
 document.querySelector('footer').insertAdjacentHTML('beforeend',`<div class="links">${links}</div>© 2026 TOYO Mobile`);
 })();
 </script>
+   <style>
+.card{position:relative}
+.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
+</style>
 <script>
 (()=>{
 let saved=[], only=false;
@@ -631,6 +640,52 @@ document.querySelector('.bar').appendChild(b);
 paint();
 })();
 </script>
+   <style>
+.card{position:relative}
+.heart{position:absolute;top:6px;right:6px;border:0;background:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;color:#e11d48;box-shadow:0 2px 6px #0002}
+</style>
+<script>
+(()=>{
+let saved=[], only=false;
+try{saved=JSON.parse(localStorage.getItem('toyoSaved'))||[];}catch(e){}
+function paint(){
+  [...grid.children].forEach(c=>{
+    const n=c.querySelector('h3').textContent;
+    let h=c.querySelector('.heart');
+    if(!h){
+      h=document.createElement('button');
+      h.className='heart';
+      h.onclick=e=>{
+        e.stopPropagation();
+        saved=saved.includes(n)?saved.filter(x=>x!==n):[...saved,n];
+        try{localStorage.setItem('toyoSaved',JSON.stringify(saved));}catch(err){}
+        paint();
+      };
+      c.appendChild(h);
+    }
+    h.textContent=saved.includes(n)?'♥':'♡';
+    c.style.display=only&&!saved.includes(n)?'none':'';
+  });
+  count.textContent=[...grid.children].filter(c=>!c.style.display).length+' phones';
+}
+new MutationObserver(paint).observe(grid,{childList:true});
+const b=document.createElement('button');
+b.textContent='♡ Saved';
+b.onclick=()=>{
+  only=!only;
+  b.textContent=only?'All phones':'♡ Saved';
+  chooseBrand(''); paint();
+  listTitle.scrollIntoView({behavior:'smooth'});
+};
+document.querySelector('.bar').appendChild(b);
+paint();
+})();
+</script>
+   <style>
+.wa{display:block;text-align:center;background:#128c4a;color:#fff;padding:11px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
+.about{margin:20px 12px;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:1.7}
+.about h2{margin:0;font-size:18px;color:var(--rain)}
+</style>
 <script>
 (()=>{
 const a=document.createElement('a');
@@ -646,6 +701,13 @@ document.querySelector('footer').insertAdjacentHTML('beforebegin',
  '<section class="about"><h2>About Us</h2>TOYO Mobile par Pakistan mein mobile phones ki qeematein aur specifications dekhein aur compare karein. Qeematein andazan hain, khareedne se pehle dukaan se confirm karein.</section>');
 })();
 </script>
+   <style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.chips button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--rain);border-radius:20px;background:#fff;color:var(--rain);font-weight:bold}
+.promo{margin:20px 12px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#06164a,#0a52d6);color:#fff}
+.promo h2{margin:0 0 6px;font-size:18px}
+.promo button{background:#fff;color:#0a52d6;border:0;border-radius:8px;padding:10px 16px;font-weight:bold}
+</style>
 <script>
 (()=>{
 const chips=[30000,50000,80000,150000].map(v=>
@@ -655,7 +717,17 @@ document.querySelector('.compare').insertAdjacentHTML('beforebegin',
  `<div class="promo"><h2>Compare. Decide. Buy the Best.</h2><p>Do phones side by side dekhein.</p><button onclick="document.querySelector('.compare').scrollIntoView({behavior:'smooth'})">Compare Now</button></div>`);
 })();
 </script>
-<script>
+   <script>
+(()=>{
+const data={
+"Redmi 15C":{price:46999,ram:"4GB RAM · 128GB",display:"6.9-inch IPS LCD, 120Hz",processor:"Helio G81 Ultra",camera:"50MP",front:"8MP",battery:"6000mAh",charging:"33W",os:"Android 15",network:"4G",sim:"Dual SIM",weight:"205g",release:"2025"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
 (()=>{
 const show=openDetails;
 openDetails=function(i){
@@ -668,5 +740,54 @@ openDetails=function(i){
 };
 })();
 </script>
-</body>
+   <script>
+(()=>{
+const c={os:"Android 16",charging:"80W",network:"5G",front:"50MP",release:"2026"};
+const data={
+"OPPO Reno 15 Pro":{...c,ram:"12GB RAM · 512GB",display:"6.32-inch AMOLED, 120Hz",processor:"Dimensity 8450",camera:"200MP triple",battery:"6200mAh"},
+"OPPO Reno 15":{...c,ram:"12GB RAM · 512GB",display:"6.59-inch AMOLED, 120Hz",processor:"Snapdragon 7 Gen 4",camera:"50MP triple",battery:"6500mAh"},
+"OPPO Reno 15F":{...c,ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Snapdragon 6 Gen 1",camera:"50MP",battery:"7000mAh"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const s={display:"6.75-inch LCD, 120Hz",network:"4G"};
+const p6={display:"6.57-inch, 120Hz",camera:"50MP",battery:"7000mAh",charging:"80W"};
+const data={
+"OPPO A5i":{ram:"4GB RAM · 64GB",display:"6.67-inch LCD, 90Hz",processor:"Snapdragon 6s 4G Gen1",camera:"8MP",front:"5MP",battery:"5100mAh",charging:"45W",network:"4G"},
+"OPPO A6x":{...s,ram:"4GB RAM · 64GB",processor:"Snapdragon 685",camera:"13MP",front:"5MP",battery:"6500mAh"},
+"OPPO A6k":{...s,display:"6.75-inch, 120Hz",ram:"4GB RAM · 128GB",front:"5MP",battery:"6500mAh"},
+"OPPO A6c":{...s,ram:"4GB RAM · 64GB",processor:"Unisoc T7250",camera:"13MP",battery:"7000mAh",charging:"15W",os:"Android 15"},
+"OPPO A6":{...s,ram:"8GB RAM · 128GB",processor:"Snapdragon 685",camera:"50MP",front:"8MP",battery:"7000mAh",charging:"45W",os:"Android 15"},
+"OPPO A6s":{...s,processor:"Snapdragon 685",camera:"50MP",battery:"7000mAh",charging:"80W"},
+"OPPO A6 Pro":{...p6,ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Helio G100",network:"4G"},
+"OPPO A6s Pro":{...p6,processor:"Helio G100 Max"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
+   <script>
+(()=>{
+const a={display:"6.67-inch LCD, 90Hz",processor:"Snapdragon 6s 4G Gen1",charging:"45W",os:"Android 15",network:"4G"};
+const data={
+"OPPO A5":{...a,ram:"6GB RAM · 128GB",camera:"50MP",battery:"6000mAh"},
+"OPPO A5x":{...a,ram:"4GB RAM · 64GB",camera:"32MP",battery:"6000mAh"},
+"OPPO A5 Pro":{...a,display:"",ram:"8GB RAM · 128GB",camera:"50MP",battery:"5800mAh"},
+"OPPO Reno 13F":{ram:"8GB RAM · 256GB",display:"6.67-inch AMOLED",processor:"Helio G100",camera:"50MP",battery:"5800mAh",charging:"45W",network:"4G"},
+"OPPO Reno 13":{ram:"8GB RAM · 256GB",display:"6.59-inch AMOLED",processor:"Dimensity 8350",camera:"50MP",front:"50MP",battery:"5600mAh",charging:"80W",network:"5G"},
+"OPPO Reno 14F":{ram:"8GB RAM · 256GB",display:"6.57-inch",processor:"Snapdragon 6 Gen 1",network:"5G"},
+"OPPO Reno 16F":{ram:"8GB RAM · 256GB",display:"6.57-inch AMOLED, 120Hz",processor:"Dimensity 7300-Energy",camera:"50MP triple",front:"50MP",battery:"7000mAh",charging:"80W",os:"Android 16",network:"5G"},
+"OPPO Reno 16":{ram:"12GB RAM · 256GB",display:"6.32-inch AMOLED, 120Hz",processor:"Snapdragon 7 Gen 4",camera:"50MP triple",front:"50MP",battery:"6700mAh",charging:"80W",os:"Android 16",network:"5G"}
+};
+phones.forEach(p=>Object.assign(p,data[p.name]||{}));
+renderPhones();
+fillCompare();
+})();
+</script>
 </html>
