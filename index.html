@@ -321,17 +321,14 @@ function imgCandidates(img){
   return list;
 }
 function imgTag(p){
-  const c = imgCandidates(p.img);
-  return `<img src="${GS + c[0]}" data-img="${p.img}" data-step="0" alt="${p.name}" referrerpolicy="no-referrer" loading="lazy" onerror="imgErr(this)">`;
+  return `<img src="images/${p.img}" data-img="${p.img}" data-step="-1" alt="${p.name}" loading="lazy" onerror="imgErr(this)">`;
 }
 function imgErr(el){
   const c = imgCandidates(el.dataset.img);
-  const s = parseInt(el.dataset.step) + 1;
+  const s = parseInt(el.dataset.step || "-1", 10) + 1;
   el.dataset.step = s;
   if(s < c.length){
     el.src = GS + c[s];
-  } else if(s === c.length){
-    el.src = 'images/' + el.dataset.img;
   } else {
     el.onerror = null;
     el.src = FALLBACK;
@@ -728,17 +725,7 @@ fillCompare();
 })();
 </script>
    <script>
-(()=>{
-const show=openDetails;
-openDetails=function(i){
-  show(i);
-  const p=phones[i];
-  if(!p.processor){
-    document.getElementById('dPrice').insertAdjacentHTML('beforeend',
-      `<a class="btn view" style="display:block;text-align:center;text-decoration:none;font-size:14px" target="_blank" href="https://www.gsmarena.com/res.php3?sSearch=${encodeURIComponent(p.name)}">Full Specs dekhein</a>`);
-  }
-};
-})();
+// Phone specifications are displayed in the TOYO MOBILE details panel.
 </script>
    <script>
 (()=>{
